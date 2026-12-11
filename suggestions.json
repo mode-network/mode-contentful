@@ -1,0 +1,2009 @@
+[
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7LXmMAmLeCmE6VOLhELWH3",
+      "type": "Entry",
+      "createdAt": "2025-03-06T14:11:38.188Z",
+      "updatedAt": "2026-04-29T08:56:17.908Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 23,
+      "revision": 6,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "suggestions"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "name": "Synth chat window suggestions",
+      "suggestions": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "28N5BbsXmVgpIR0DaAmq1a",
+            "type": "Entry",
+            "createdAt": "2026-04-29T07:57:47.973Z",
+            "updatedAt": "2026-04-29T07:57:47.973Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Plot the autocorrelation of the square of ETH price changes",
+            "value": "Plot the autocorrelation of the square of ETH price changes"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4iJDmdbCqNynkEwPS0okTs",
+            "type": "Entry",
+            "createdAt": "2026-02-19T13:20:06.972Z",
+            "updatedAt": "2026-02-19T13:20:06.972Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Find mispriced Polymarket contracts where Synth odds disagree most",
+            "value": "Find mispriced Polymarket contracts where Synth odds disagree most"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4hAQJo6ppnEb50Y9fmS1vT",
+            "type": "Entry",
+            "createdAt": "2026-04-29T07:57:32.663Z",
+            "updatedAt": "2026-04-29T07:57:32.663Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Plot the predicted volatility of BTC, ETH and SOL over the next 24 hours",
+            "value": "Plot the predicted volatility of BTC, ETH and SOL over the next 24 hours"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "7eSuO4eeW9mXkrFOJmOnC8",
+            "type": "Entry",
+            "createdAt": "2026-02-19T13:20:27.255Z",
+            "updatedAt": "2026-02-19T13:20:27.255Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Is the BTC daily up/down contract on Polymarket a good bet right now?",
+            "value": "Is the BTC daily up/down contract on Polymarket a good bet right now?"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "6d0yqVELVp1z9Ob2kGwSUI",
+            "type": "Entry",
+            "createdAt": "2026-04-29T07:57:11.718Z",
+            "updatedAt": "2026-04-29T07:57:11.718Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Plot Synth's predicted probability distribution for the BTC price at midday tomorrow",
+            "value": "Plot Synth's predicted probability distribution for the BTC price at midday tomorrow"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "1WAJBDwLapvkDWz1EmFgNE",
+            "type": "Entry",
+            "createdAt": "2026-02-19T13:20:41.503Z",
+            "updatedAt": "2026-02-19T13:20:41.503Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Compare Synth probability vs Polymarket odds for ETH price ranges",
+            "value": "Compare Synth probability vs Polymarket odds for ETH price ranges"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "2vIFEVInAGTOnftt3WuXhO",
+            "type": "Entry",
+            "createdAt": "2026-04-29T07:58:07.772Z",
+            "updatedAt": "2026-04-29T07:58:07.772Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Plot Synth's predicted probability distribution for SPY at market open 9.30am ET",
+            "value": "Plot Synth's predicted probability distribution for SPY at market open 9.30am ET"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "6dznqn2K33dPZXzrdkwdZi",
+            "type": "Entry",
+            "createdAt": "2026-02-19T13:20:58.800Z",
+            "updatedAt": "2026-02-19T13:20:58.800Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Where should I set my stoploss for a 10x long on SOL",
+            "value": "Where should I set my stoploss for a 10x long on SOL"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4CfoKoT4ds31Y7LwYbnaxg",
+            "type": "Entry",
+            "createdAt": "2026-02-19T13:21:20.489Z",
+            "updatedAt": "2026-02-19T13:21:20.489Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Rank NVDA, TSLA, AAPL, GOOGL by forecasted 24h volatility",
+            "value": "Rank NVDA, TSLA, AAPL, GOOGL by forecasted 24h volatility"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "5EGJoMPuy6RPQghTVn3hcQ",
+            "type": "Entry",
+            "createdAt": "2026-02-19T13:21:33.254Z",
+            "updatedAt": "2026-02-19T13:21:33.254Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "What's the 90% confidence range for SPY over the next 24 hours?",
+            "value": "What's the 90% confidence range for SPY over the next 24 hours?"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "1vnvqzqIqRSNseYzgJ8doB",
+            "type": "Entry",
+            "createdAt": "2026-02-19T13:21:50.953Z",
+            "updatedAt": "2026-02-19T13:21:50.953Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "What's the probability of a 3% TSLA move in the next 12 hours?",
+            "value": "What's the probability of a 3% TSLA move in the next 12 hours?"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1frozXfJrPFunt8LVHSVcs",
+      "type": "Entry",
+      "createdAt": "2025-08-05T15:56:23.978Z",
+      "updatedAt": "2025-08-06T19:05:56.455Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 11,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "suggestions"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "name": "Trade Chat Window Suggestions",
+      "suggestions": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4edWisWjScTInl77eGiY2G",
+            "type": "Entry",
+            "createdAt": "2025-08-05T15:56:09.850Z",
+            "updatedAt": "2025-08-05T15:56:09.850Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 4,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Analyze my position",
+            "value": "Analyze my position and give me a trading strategy for the next 24 hours"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3Fr1QqqlkZM9sZX9k4Sfl9",
+            "type": "Entry",
+            "createdAt": "2025-04-10T10:20:04.756Z",
+            "updatedAt": "2025-04-10T10:20:04.756Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Show me synth forecasts",
+            "value": "Show me synth forecasts"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3FN3mt5LD8otAuLy5RdN1b",
+            "type": "Entry",
+            "createdAt": "2025-08-05T17:06:45.721Z",
+            "updatedAt": "2025-08-06T17:02:27.852Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 8,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Trading strategy",
+            "value": "Give me a trading strategy for the next 24 hours which includes a stop loss and take profit level using synth data"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "1pdfPhn5x8HAKvBBLXcW6S",
+            "type": "Entry",
+            "createdAt": "2025-08-06T19:04:12.587Z",
+            "updatedAt": "2025-08-06T19:04:12.587Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "What is Synth?",
+            "value": "What is Synth?"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "49Xua3Nuu5vqLvENwW8SGI",
+      "type": "Entry",
+      "createdAt": "2025-02-06T15:57:23.644Z",
+      "updatedAt": "2025-07-09T03:58:54.020Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 18,
+      "revision": 6,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "suggestions"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "name": "Chat Window Suggestions",
+      "suggestions": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "6Yh7II4b6xdW2N0lOKNy9L",
+            "type": "Entry",
+            "createdAt": "2025-03-03T13:24:02.647Z",
+            "updatedAt": "2025-03-03T13:24:02.647Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "What is Mode?",
+            "value": "What is Mode network?"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "g9RbosDcmVAvHAt7bZmjh",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:17:09.045Z",
+            "updatedAt": "2025-02-05T15:17:09.045Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Swap 1 ETH to USDC",
+            "value": "Swap 1 ETH to USDC"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4lI3cVVDs4EQVeZWLIHNmR",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:17:26.660Z",
+            "updatedAt": "2025-03-03T13:45:32.325Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 5,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Stake all my Mode for veMODE",
+            "value": "Stake all my Mode for veMODE"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3Fr1QqqlkZM9sZX9k4Sfl9",
+            "type": "Entry",
+            "createdAt": "2025-04-10T10:20:04.756Z",
+            "updatedAt": "2025-04-10T10:20:04.756Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Show me synth forecasts",
+            "value": "Show me synth forecasts"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "31DsDhG1apFGLE1fhTG0wD",
+            "type": "Entry",
+            "createdAt": "2025-06-02T21:23:55.136Z",
+            "updatedAt": "2025-06-02T21:24:00.648Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 7,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Image analysis",
+            "value": "Analyse the BTC position of this screenshot"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3sPLF8YovHah0QqZB7sVDS",
+      "type": "Entry",
+      "createdAt": "2025-04-10T11:12:39.666Z",
+      "updatedAt": "2025-07-09T03:57:34.454Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 12,
+      "revision": 4,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "suggestions"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "name": "Mode Terminal Chat Window",
+      "suggestions": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "40MJkHUKR2KiiUwDUWuKNi",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:18:05.403Z",
+            "updatedAt": "2025-04-10T10:21:30.594Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 7,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Swap $100 worth of ETH for USDC",
+            "value": "Swap $100 worth of ETH for USDC"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4lI3cVVDs4EQVeZWLIHNmR",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:17:26.660Z",
+            "updatedAt": "2025-03-03T13:45:32.325Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 5,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Stake all my Mode for veMODE",
+            "value": "Stake all my Mode for veMODE"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3Fr1QqqlkZM9sZX9k4Sfl9",
+            "type": "Entry",
+            "createdAt": "2025-04-10T10:20:04.756Z",
+            "updatedAt": "2025-04-10T10:20:04.756Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Show me synth forecasts",
+            "value": "Show me synth forecasts"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5aEA2pablJ6hdILdYsAj0w",
+      "type": "Entry",
+      "createdAt": "2025-02-05T16:27:59.401Z",
+      "updatedAt": "2025-06-02T21:26:09.478Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 24,
+      "revision": 8,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "suggestions"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "name": "Transact Actions",
+      "suggestions": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3Y6XLUdcdnNhNrz5bPOLT4",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:54:05.140Z",
+            "updatedAt": "2025-04-10T11:32:44.578Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 16,
+            "revision": 6,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Swap",
+            "value": "Swap $100 worth of ETH to USDC"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4jlDTnR9UXOO3Vx1P6a4D5",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:53:15.561Z",
+            "updatedAt": "2025-02-28T10:47:33.017Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 9,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Claim protocol incentives",
+            "value": "Claim OP I earned from protocol incentives on Merkl"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4lI3cVVDs4EQVeZWLIHNmR",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:17:26.660Z",
+            "updatedAt": "2025-03-03T13:45:32.325Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 5,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Stake all my Mode for veMODE",
+            "value": "Stake all my Mode for veMODE"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4KZQYKgx0ytnCjqXeE10fX",
+            "type": "Entry",
+            "createdAt": "2025-02-28T14:00:59.196Z",
+            "updatedAt": "2025-02-28T14:01:18.658Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 9,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Vote in governance",
+            "value": "Use my veMODE and split it evenly across all gauges"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "7yy2kbI6yQf8PwHQz3iZ18",
+            "type": "Entry",
+            "createdAt": "2025-02-28T16:54:54.766Z",
+            "updatedAt": "2025-02-28T16:54:54.766Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 4,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Global address",
+            "value": "Create a global address for Mode"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3Fr1QqqlkZM9sZX9k4Sfl9",
+            "type": "Entry",
+            "createdAt": "2025-04-10T10:20:04.756Z",
+            "updatedAt": "2025-04-10T10:20:04.756Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Show me synth forecasts",
+            "value": "Show me synth forecasts"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "31DsDhG1apFGLE1fhTG0wD",
+            "type": "Entry",
+            "createdAt": "2025-06-02T21:23:55.136Z",
+            "updatedAt": "2025-06-02T21:24:00.648Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 7,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Image analysis",
+            "value": "Analyse the BTC position of this screenshot"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1ri90lGbbCgyZ68tCjCAXL",
+      "type": "Entry",
+      "createdAt": "2025-02-06T16:46:52.517Z",
+      "updatedAt": "2025-06-02T21:24:35.036Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 17,
+      "revision": 7,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "suggestions"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "name": "Dashboard widget",
+      "suggestions": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "g9RbosDcmVAvHAt7bZmjh",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:17:09.045Z",
+            "updatedAt": "2025-02-05T15:17:09.045Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Swap 1 ETH to USDC",
+            "value": "Swap 1 ETH to USDC"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4lI3cVVDs4EQVeZWLIHNmR",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:17:26.660Z",
+            "updatedAt": "2025-03-03T13:45:32.325Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 5,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Stake all my Mode for veMODE",
+            "value": "Stake all my Mode for veMODE"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "40MJkHUKR2KiiUwDUWuKNi",
+            "type": "Entry",
+            "createdAt": "2025-02-05T15:18:05.403Z",
+            "updatedAt": "2025-04-10T10:21:30.594Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 7,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Swap $100 worth of ETH for USDC",
+            "value": "Swap $100 worth of ETH for USDC"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3Fr1QqqlkZM9sZX9k4Sfl9",
+            "type": "Entry",
+            "createdAt": "2025-04-10T10:20:04.756Z",
+            "updatedAt": "2025-04-10T10:20:04.756Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Show me synth forecasts",
+            "value": "Show me synth forecasts"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "31DsDhG1apFGLE1fhTG0wD",
+            "type": "Entry",
+            "createdAt": "2025-06-02T21:23:55.136Z",
+            "updatedAt": "2025-06-02T21:24:00.648Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 7,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Image analysis",
+            "value": "Analyse the BTC position of this screenshot"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "73IKrhukd8Voja6LMqooxv",
+      "type": "Entry",
+      "createdAt": "2025-05-09T09:38:05.038Z",
+      "updatedAt": "2025-05-09T09:38:05.038Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 11,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "suggestions"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "name": "Synth transact action",
+      "suggestions": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4JY3pBPMGWTXNKjkzLka2B",
+            "type": "Entry",
+            "createdAt": "2025-05-05T18:58:42.173Z",
+            "updatedAt": "2025-05-05T18:58:42.173Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "5% increase",
+            "value": "What's the probability that BTC will increase 5% today?"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3Fr1QqqlkZM9sZX9k4Sfl9",
+            "type": "Entry",
+            "createdAt": "2025-04-10T10:20:04.756Z",
+            "updatedAt": "2025-04-10T10:20:04.756Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Show me synth forecasts",
+            "value": "Show me synth forecasts"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4W6Lrqjw5Skszc6qFyj4cU",
+            "type": "Entry",
+            "createdAt": "2025-05-05T19:00:27.478Z",
+            "updatedAt": "2025-05-05T19:00:33.616Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 6,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "Histogram",
+            "value": "Plot a histogram of the Bitcoin final price path"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "5k7jbyTQlvqcB2ulSqEB1J",
+            "type": "Entry",
+            "createdAt": "2025-05-05T19:01:33.223Z",
+            "updatedAt": "2025-05-05T19:01:33.223Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "top miners",
+            "value": "Who are the top miners on Synth?"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "0ys6XRodeAPdY0jMzjZb0",
+            "type": "Entry",
+            "createdAt": "2025-05-05T19:03:11.919Z",
+            "updatedAt": "2025-05-05T19:03:11.919Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 4,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "51% range in 12 h",
+            "value": "What's the 51% of price range of BTC in the next 12 hours?"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "5n8PUTUwfcYnFAFMI9qKwW",
+            "type": "Entry",
+            "createdAt": "2025-05-05T19:03:39.668Z",
+            "updatedAt": "2025-05-05T19:03:39.668Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "liquidation probability",
+            "value": "What's the liquidation probability for my perps positions?"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "JgxWAdd9gAmd75AzevXPl",
+            "type": "Entry",
+            "createdAt": "2025-05-05T19:03:57.574Z",
+            "updatedAt": "2025-05-05T19:03:57.574Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "money BTC options",
+            "value": "How much should I pay for at the money BTC options? "
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "9HzjQLwh2DTf1SvtcEctX",
+            "type": "Entry",
+            "createdAt": "2025-05-05T19:04:14.573Z",
+            "updatedAt": "2025-05-05T19:04:14.573Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 2,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "suggestion"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "label": "liquidity range",
+            "value": "What is the best BTC liquidity range on Uniswap to maximize my return?"
+          }
+        }
+      ]
+    }
+  }
+]
