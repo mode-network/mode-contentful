@@ -1,0 +1,6415 @@
+[
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6yzABUIFgX6H8LWXVYg2WJ",
+      "type": "Entry",
+      "createdAt": "2024-06-03T07:48:55.931Z",
+      "updatedAt": "2025-05-30T11:17:21.213Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 84,
+      "revision": 39,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "OPClaimHedgeyLink"
+      },
+      "localizedValue": {
+        "en-US": "https://app.sablier.com/airdrops/?t=search&c=10&m=0x1fd06c720c18935fd58327a8fef9859445e2d40d&o=true"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2KRBWHEouPH5MDgARICsvJ",
+      "type": "Entry",
+      "createdAt": "2025-01-02T15:35:29.931Z",
+      "updatedAt": "2025-01-02T15:35:29.931Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "3rdPartyApp"
+      },
+      "localizedValue": {
+        "en-US": "3rd party app"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1zv3mo6txQnngpEM7IjciQ",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:37:06.253Z",
+      "updatedAt": "2025-01-02T15:34:24.028Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "warningModalContent"
+      },
+      "localizedValue": {
+        "en-US": "Using 3rd party applications and interacting with them carries risks. Please DYOR and do not engage in activities you are unfamiliar with. Mode does not control the code or content of these websites.",
+        "uk-UA": "Використання програм сторонніх розробників і взаємодія з ними несуть за собою ризик. Будь ласка, перевіряйте всю інформацію і користуйтеся цими програмами на власний страх і ризик. Mode не контролює код або вміст цих веб-сайтів."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6PhXXaHfa3tyIJqqmbvqsD",
+      "type": "Entry",
+      "createdAt": "2024-12-26T10:23:11.206Z",
+      "updatedAt": "2024-12-26T10:23:11.206Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "switchNetwork"
+      },
+      "localizedValue": {
+        "en-US": "Switch network"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7u3SwfHkJggtUW7zLcns9a",
+      "type": "Entry",
+      "createdAt": "2024-12-25T12:40:06.882Z",
+      "updatedAt": "2024-12-25T12:44:59.650Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "noDeposiyHistory"
+      },
+      "localizedValue": {
+        "en-US": "You have no deposit history yet"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3HgiLIywCayoe4qPoYk3si",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:25:49.442Z",
+      "updatedAt": "2024-12-25T10:47:56.809Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "asset"
+      },
+      "localizedValue": {
+        "en-US": "asset",
+        "uk-UA": "актив"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "31qA3QK9TmRu8rEp4y7RCs",
+      "type": "Entry",
+      "createdAt": "2024-12-25T10:43:58.059Z",
+      "updatedAt": "2024-12-25T10:43:58.059Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "completed"
+      },
+      "localizedValue": {
+        "en-US": "completed"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6apH8ZW1JqmZYRlghlymY",
+      "type": "Entry",
+      "createdAt": "2024-12-25T10:43:37.566Z",
+      "updatedAt": "2024-12-25T10:43:37.566Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "Amount"
+      },
+      "localizedValue": {
+        "en-US": "amount"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2USUdvmeUZHnvY3fCpkn73",
+      "type": "Entry",
+      "createdAt": "2024-12-24T11:40:01.218Z",
+      "updatedAt": "2024-12-24T11:40:01.218Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "depositHistory"
+      },
+      "localizedValue": {
+        "en-US": "Deposit history"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "K0k7wH9NOuzK8PaTz3dNr",
+      "type": "Entry",
+      "createdAt": "2024-12-23T16:18:22.811Z",
+      "updatedAt": "2024-12-23T16:18:22.811Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "copyGlobalAddressCheckboxLabel"
+      },
+      "localizedValue": {
+        "en-US": "I acknowledge to always send test transactions and double check addresses."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "49vER39TvsdLWWqVbdn4Ae",
+      "type": "Entry",
+      "createdAt": "2024-12-23T16:01:13.186Z",
+      "updatedAt": "2024-12-23T16:01:13.186Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "globalAddressCopyWarning"
+      },
+      "localizedValue": {
+        "en-US": "please insure to ALWAYS send a test transaction first, and use ONLY supported networks and tokens or funds WILL BE LOST."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4RqG9erLBRjQw6RVbUONJQ",
+      "type": "Entry",
+      "createdAt": "2024-12-23T16:00:37.161Z",
+      "updatedAt": "2024-12-23T16:00:37.161Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "warning"
+      },
+      "localizedValue": {
+        "en-US": "Warning"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4WWlZS4cAWJalpxx3qrnBu",
+      "type": "Entry",
+      "createdAt": "2024-12-23T15:32:04.804Z",
+      "updatedAt": "2024-12-23T15:32:04.804Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "connectWalletToGenerateGlobalAddress"
+      },
+      "localizedValue": {
+        "en-US": "Connect your wallet to generate global address."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "TKDNVadU5sy3i1NuNUnKw",
+      "type": "Entry",
+      "createdAt": "2024-12-23T14:05:25.136Z",
+      "updatedAt": "2024-12-23T14:05:25.136Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "sendFunds"
+      },
+      "localizedValue": {
+        "en-US": "Send funds"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3fUJbGSqTHmrsUItLqQjOB",
+      "type": "Entry",
+      "createdAt": "2024-12-23T13:46:07.858Z",
+      "updatedAt": "2024-12-23T13:46:07.858Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "supportedTokensAndFeesSectionDesc"
+      },
+      "localizedValue": {
+        "en-US": "Only send the following tokens on BASE. Using other tokens or networks might result in a loss of funds."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2MFoQElgKsbagqhd0qX71x",
+      "type": "Entry",
+      "createdAt": "2024-12-23T13:44:52.136Z",
+      "updatedAt": "2024-12-23T13:45:40.384Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "supportedTokensAndFeesSectionTitle"
+      },
+      "localizedValue": {
+        "en-US": "Supported tokens & Fees"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5AYVAxp7hZnLC3C9rLCpcj",
+      "type": "Entry",
+      "createdAt": "2024-12-20T11:43:09.424Z",
+      "updatedAt": "2024-12-20T11:43:09.424Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "globalAddressModePageLinkTitle"
+      },
+      "localizedValue": {
+        "en-US": "Supported tokens, fees, and transaction history"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5ZXBkNqfdVA1MDlRGLfRfK",
+      "type": "Entry",
+      "createdAt": "2024-12-19T11:12:18.442Z",
+      "updatedAt": "2024-12-19T11:12:18.442Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "moreInfo"
+      },
+      "localizedValue": {
+        "en-US": "More info"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1ARr6BlEsRzhkGBGugFAMN",
+      "type": "Entry",
+      "createdAt": "2024-12-19T09:45:43.084Z",
+      "updatedAt": "2024-12-19T11:11:54.123Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "globalAddressTooltipContent"
+      },
+      "localizedValue": {
+        "en-US": "Global Address by ZeroDev uses smart contracts to forward your funds to your wallet across chains. Make sure to use BASE as the network, and only send USDC, USDT, wBTC, ETH, or wETH. "
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7DRQiFrJYaztC4X9ilGEh7",
+      "type": "Entry",
+      "createdAt": "2024-12-19T10:09:38.342Z",
+      "updatedAt": "2024-12-19T10:09:38.342Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "generate"
+      },
+      "localizedValue": {
+        "en-US": "Generate"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5g03ArEKaOeHaiHTYbxELg",
+      "type": "Entry",
+      "createdAt": "2024-12-19T10:06:42.214Z",
+      "updatedAt": "2024-12-19T10:06:42.214Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "free"
+      },
+      "localizedValue": {
+        "en-US": "free"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3KOADNx8tQWTl5CJQuOrmP",
+      "type": "Entry",
+      "createdAt": "2024-12-19T10:06:30.995Z",
+      "updatedAt": "2024-12-19T10:06:30.995Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "createGlobalAddress"
+      },
+      "localizedValue": {
+        "en-US": "Create Global Address"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "24twKDOICr1fKrNZDQUB6J",
+      "type": "Entry",
+      "createdAt": "2024-12-18T12:37:26.560Z",
+      "updatedAt": "2024-12-18T12:37:26.560Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "steps"
+      },
+      "localizedValue": {
+        "en-US": "Steps"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "c4QJlp6ZZvbpQdMfVFvFq",
+      "type": "Entry",
+      "createdAt": "2024-12-18T11:40:06.440Z",
+      "updatedAt": "2024-12-18T11:40:06.440Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "withdrawalDurationCheckboxLabel"
+      },
+      "localizedValue": {
+        "en-US": "I understand it will take ~7 days until my my funds are claimable on Ethereum Mainnet"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2sVUoiUaC3hffJNLKK1W3V",
+      "type": "Entry",
+      "createdAt": "2024-12-18T11:38:35.945Z",
+      "updatedAt": "2024-12-18T11:38:35.945Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "initiate"
+      },
+      "localizedValue": {
+        "en-US": "Initiate"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "32gBdy0jK4GkyW7H5XGyg4",
+      "type": "Entry",
+      "createdAt": "2024-12-18T11:38:21.140Z",
+      "updatedAt": "2024-12-18T11:38:21.140Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "waitingForConfirmation"
+      },
+      "localizedValue": {
+        "en-US": "Waiting for confirmation..."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6Gc0uy9ENE6QPHCssyHzZK",
+      "type": "Entry",
+      "createdAt": "2024-12-18T10:40:02.934Z",
+      "updatedAt": "2024-12-18T10:55:22.584Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "review"
+      },
+      "localizedValue": {
+        "en-US": "Review"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "381aSCzWBE1UGcUbuMgwHE",
+      "type": "Entry",
+      "createdAt": "2024-12-18T10:54:01.770Z",
+      "updatedAt": "2024-12-18T10:54:01.770Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "transaction"
+      },
+      "localizedValue": {
+        "en-US": "transaction"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1pJWm8Zo8vTpLXW2a34kOo",
+      "type": "Entry",
+      "createdAt": "2024-12-17T13:18:34.458Z",
+      "updatedAt": "2024-12-17T13:18:34.458Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "invalidWalletAddress"
+      },
+      "localizedValue": {
+        "en-US": "Invalid wallet address"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "78IH4RAImmCXpcBXJo8bFU",
+      "type": "Entry",
+      "createdAt": "2024-12-17T13:17:54.066Z",
+      "updatedAt": "2024-12-17T13:17:54.066Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "required"
+      },
+      "localizedValue": {
+        "en-US": "Required"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6UTttWC9yM0iuBW4HHTYyG",
+      "type": "Entry",
+      "createdAt": "2024-12-17T13:14:34.578Z",
+      "updatedAt": "2024-12-17T13:14:34.578Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "optional"
+      },
+      "localizedValue": {
+        "en-US": "optional"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6Xx0v2BbAjPQZhjMgyAujL",
+      "type": "Entry",
+      "createdAt": "2024-12-17T13:12:53.133Z",
+      "updatedAt": "2024-12-17T13:12:53.133Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "recipientAddressCheckboxLabel"
+      },
+      "localizedValue": {
+        "en-US": "Use a different recipient address"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5zDLzwQ5JUZPeIQkPEaO78",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:26:40.177Z",
+      "updatedAt": "2024-12-16T13:51:52.438Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "bridge"
+      },
+      "localizedValue": {
+        "en-US": "Bridge",
+        "uk-UA": "брідж"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "SnO0KQ0FSocoexvD95Auz",
+      "type": "Entry",
+      "createdAt": "2024-12-16T12:24:40.469Z",
+      "updatedAt": "2024-12-16T12:24:40.469Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "why"
+      },
+      "localizedValue": {
+        "en-US": "Why?"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "80ROV809U05Lt0RtOFwA5",
+      "type": "Entry",
+      "createdAt": "2024-12-16T12:16:18.350Z",
+      "updatedAt": "2024-12-16T12:16:18.350Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modeCanonicalBridgeWithdrawDesc"
+      },
+      "localizedValue": {
+        "en-US": "The native Mode bridge based on the Optimism canonical bridge. Withdrawals usually take ~7 days."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3VNYaNY6cWp2NPWpoIFwVA",
+      "type": "Entry",
+      "createdAt": "2024-12-16T12:15:35.799Z",
+      "updatedAt": "2024-12-16T12:15:35.799Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modeCanonicalBridgeDepositDesc"
+      },
+      "localizedValue": {
+        "en-US": "The native Mode bridge based on the Optimism canonical bridge. Deposits usually take ~4 minutes."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6Hh7pGTgmz3DbCFGJe4Cba",
+      "type": "Entry",
+      "createdAt": "2024-12-16T11:55:25.315Z",
+      "updatedAt": "2024-12-16T12:14:51.386Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modeCanonicalBridgeTitle"
+      },
+      "localizedValue": {
+        "en-US": "Mode Canonical Bridge"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2mis0jc3Fbq9SKB0NnlArd",
+      "type": "Entry",
+      "createdAt": "2024-12-16T11:44:58.327Z",
+      "updatedAt": "2024-12-16T11:44:58.327Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "get"
+      },
+      "localizedValue": {
+        "en-US": "Get"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4c5va45AoxMQsh0KU2Eq0R",
+      "type": "Entry",
+      "createdAt": "2024-12-16T11:42:46.768Z",
+      "updatedAt": "2024-12-16T11:42:46.768Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "from"
+      },
+      "localizedValue": {
+        "en-US": "From"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7q3XKxRIzYkG05o1MsrSQF",
+      "type": "Entry",
+      "createdAt": "2024-12-16T11:42:35.476Z",
+      "updatedAt": "2024-12-16T11:42:35.476Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "to"
+      },
+      "localizedValue": {
+        "en-US": "To"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "f08XZt7jbqnF33SHMApFI",
+      "type": "Entry",
+      "createdAt": "2024-12-16T11:42:24.264Z",
+      "updatedAt": "2024-12-16T11:42:24.264Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "deposit"
+      },
+      "localizedValue": {
+        "en-US": "Deposit"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "ASGUZbkf6H3NoIkK5IuB5",
+      "type": "Entry",
+      "createdAt": "2024-12-16T11:42:07.576Z",
+      "updatedAt": "2024-12-16T11:42:07.576Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "withdrawal"
+      },
+      "localizedValue": {
+        "en-US": "Withdrawal"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1dTtAPzEPzx9MPrMTqiZVA",
+      "type": "Entry",
+      "createdAt": "2024-12-12T16:08:02.143Z",
+      "updatedAt": "2024-12-12T16:08:02.143Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "back"
+      },
+      "localizedValue": {
+        "en-US": "Back"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4Wb0SQqiGnlI7zP1VUEO8N",
+      "type": "Entry",
+      "createdAt": "2024-12-12T14:40:11.427Z",
+      "updatedAt": "2024-12-12T14:40:11.427Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "bridgeSupportDescPart2"
+      },
+      "localizedValue": {
+        "en-US": "and reach out to our community managers."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3d4rzU5oBL4TKIBdKmzvak",
+      "type": "Entry",
+      "createdAt": "2024-12-12T14:34:10.375Z",
+      "updatedAt": "2024-12-12T14:38:23.536Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 15,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "bridgeSupportDescPart1"
+      },
+      "localizedValue": {
+        "en-US": "Not sure how to move your funds, or need help with any of the options above? Join our"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5rgysSGdPer0LwBJVZCKn2",
+      "type": "Entry",
+      "createdAt": "2024-12-12T14:30:34.464Z",
+      "updatedAt": "2024-12-12T14:30:34.464Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "support"
+      },
+      "localizedValue": {
+        "en-US": "Support"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7KL36zBRwEdq4CEU9SURWq",
+      "type": "Entry",
+      "createdAt": "2024-12-12T12:50:14.312Z",
+      "updatedAt": "2024-12-12T12:50:14.312Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "globalAddressDesc"
+      },
+      "localizedValue": {
+        "en-US": "Send supported tokens to your global address on BASE and they will automatically be forwarded to your wallet on Mode."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "63NiWkSAfoHxcD0Uvsw06",
+      "type": "Entry",
+      "createdAt": "2024-12-12T12:49:12.956Z",
+      "updatedAt": "2024-12-12T12:49:12.956Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "globalAddressTitle"
+      },
+      "localizedValue": {
+        "en-US": "From an exchange"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "44HB8jJq4r8omacxjF0L0",
+      "type": "Entry",
+      "createdAt": "2024-12-12T12:47:54.137Z",
+      "updatedAt": "2024-12-12T12:47:54.137Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "usingBridgeTitle"
+      },
+      "localizedValue": {
+        "en-US": "Using a Bridge"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2F4lJF1qJcSlADqjxuQDt",
+      "type": "Entry",
+      "createdAt": "2024-12-02T12:32:39.508Z",
+      "updatedAt": "2024-12-02T13:16:42.262Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "governanceCalendarHeader"
+      },
+      "localizedValue": {
+        "en-US": "Governance calendar"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "36WJy7ngClv6MH9jNESWGL",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:36:05.916Z",
+      "updatedAt": "2024-07-05T11:25:43.222Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 14,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "thirdPartyBridgesWarning"
+      },
+      "localizedValue": {
+        "en-US": "Warning: These are 3rd party applications and interacting with them carries risks.\n\nPlease DYOR and do not engage in activities you are unfamiliar with.",
+        "uk-UA": "Це бриджи сторонніх розробників. Використовуйте їх на свій страх і ризик."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5mqkcybImrjAM4rz1jWQUH",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:20:15.736Z",
+      "updatedAt": "2024-06-18T09:42:19.850Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modeEcosystem"
+      },
+      "localizedValue": {
+        "en-US": "Mode Ecosystem",
+        "uk-UA": "Екосистема Mode"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "44iW0qjI3fcgaBsfttIfuq",
+      "type": "Entry",
+      "createdAt": "2024-06-13T12:42:25.590Z",
+      "updatedAt": "2024-06-17T15:25:40.610Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "activityPtsTooltip"
+      },
+      "localizedValue": {
+        "en-US": "Activity points are earned through fees spent on transactions, and volume as a share of the daily total. Updates daily at 11am UTC."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4FasXOGFUcLenj0P5pJCO0",
+      "type": "Entry",
+      "createdAt": "2024-06-13T12:48:16.700Z",
+      "updatedAt": "2024-06-13T12:48:16.700Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 2,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "liquidity"
+      },
+      "localizedValue": {
+        "en-US": "Liquidity"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5mK6hvBuhFpwCJSJU3A0TA",
+      "type": "Entry",
+      "createdAt": "2024-06-13T12:43:03.411Z",
+      "updatedAt": "2024-06-13T12:47:46.052Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "liquidityPtsTooltip"
+      },
+      "localizedValue": {
+        "en-US": "Liquidity points are earned by providing liquidity to dapps. Some protocols and some token pairs have higher multipliers."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "69BwmsYD91ek5Zi4nx7IZt",
+      "type": "Entry",
+      "createdAt": "2024-06-13T12:47:21.459Z",
+      "updatedAt": "2024-06-13T12:47:21.459Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "activity"
+      },
+      "localizedValue": {
+        "en-US": "Activity"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6dnmaOKN9f45IIO5BMXNAk",
+      "type": "Entry",
+      "createdAt": "2024-06-03T14:49:08.018Z",
+      "updatedAt": "2024-06-11T16:11:27.774Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "ineligibleToClaimTitle"
+      },
+      "localizedValue": {
+        "en-US": "RESTRICTED REGION"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "Ooxk4RLKr3Z9agJHtn8Su",
+      "type": "Entry",
+      "createdAt": "2024-06-03T14:50:28.400Z",
+      "updatedAt": "2024-06-11T16:11:09.754Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "ineligibleToClaimText"
+      },
+      "localizedValue": {
+        "en-US": "We have detected that you are located in a restricted territory such as US, UK, China, Cuba, Iran, North Korea, Russia, Syria. For an extended list please check our Terms & Conditions."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "Tu0Vrhx6i2dlADPCJa3kK",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:29:56.230Z",
+      "updatedAt": "2024-06-06T15:44:51.805Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 14,
+      "revision": 4,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "pointsIncluded"
+      },
+      "localizedValue": {
+        "en-US": "Indexed, start using dapp to earn points",
+        "uk-UA": "Бали враховані"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5KTYTAX17PuwvVX2Llzs07",
+      "type": "Entry",
+      "createdAt": "2024-05-23T12:01:36.248Z",
+      "updatedAt": "2024-06-06T14:28:40.231Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "claimNow"
+      },
+      "localizedValue": {
+        "en-US": "Stake Mode"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1Ld0wReaTiTmJ4nGorU0YL",
+      "type": "Entry",
+      "createdAt": "2024-06-05T11:06:22.195Z",
+      "updatedAt": "2024-06-06T09:11:02.310Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 9,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "DevDropClaimPageHedgeyLink"
+      },
+      "localizedValue": {
+        "en-US": "https://app.hedgey.finance/claim/4ce3263b-7c7e-4414-9dc5-b4a94b594dff"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2fMS61dsRbl6d74pX3Ly5J",
+      "type": "Entry",
+      "createdAt": "2024-05-23T16:13:34.922Z",
+      "updatedAt": "2024-05-30T11:20:58.608Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "news"
+      },
+      "localizedValue": {
+        "en-US": "Updates",
+        "uk-UA": "Новини"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3NEYHXexxx7Y6gpOWKeklO",
+      "type": "Entry",
+      "createdAt": "2024-05-23T16:21:34.147Z",
+      "updatedAt": "2024-05-23T16:21:34.147Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "markAllAsRead"
+      },
+      "localizedValue": {
+        "en-US": "Mark all as read",
+        "uk-UA": "Позначити все як прочитане"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5QgvMpX2hKBxvUHTg19OLk",
+      "type": "Entry",
+      "createdAt": "2024-05-23T16:09:48.679Z",
+      "updatedAt": "2024-05-23T16:09:48.679Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "wallet"
+      },
+      "localizedValue": {
+        "en-US": "Wallet",
+        "uk-UA": "Гаманець"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1hSVQChphjyoAS1w3u5HcS",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:19:22.977Z",
+      "updatedAt": "2024-05-23T12:01:06.701Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 17,
+      "revision": 6,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "lockTokens"
+      },
+      "localizedValue": {
+        "en-US": "Stake tokens",
+        "uk-UA": "Заблокувати токени"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "M8J2IAXwqN2qIw9w9sUpK",
+      "type": "Entry",
+      "createdAt": "2024-05-21T16:54:26.414Z",
+      "updatedAt": "2024-05-21T20:05:45.920Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "seeAllTransactions"
+      },
+      "localizedValue": {
+        "en-US": "All transactions",
+        "uk-UA": "Перейти до всіх транзакцій"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3wwmu2u61nkO7wvWffzFlI",
+      "type": "Entry",
+      "createdAt": "2024-05-20T20:15:40.470Z",
+      "updatedAt": "2024-05-20T20:15:40.470Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "bridged"
+      },
+      "localizedValue": {
+        "en-US": "Bridged",
+        "uk-UA": "Виведено"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "sCagIAqKS9p8Ldcwv3NHg",
+      "type": "Entry",
+      "createdAt": "2024-05-16T17:37:09.334Z",
+      "updatedAt": "2024-05-16T17:37:09.334Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "myPoints"
+      },
+      "localizedValue": {
+        "en-US": "My points",
+        "uk-UA": "Мої бали"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4IxqikIBsO4fs7mcBNpWNi",
+      "type": "Entry",
+      "createdAt": "2024-05-08T17:11:51.469Z",
+      "updatedAt": "2024-05-08T17:11:51.469Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "bridgeNotAvailable"
+      },
+      "localizedValue": {
+        "en-US": "Bridge is not available",
+        "uk-UA": "Брідж недоступний"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4lmzlfTDkk8sLzhhc4gGQE",
+      "type": "Entry",
+      "createdAt": "2024-05-08T17:10:13.225Z",
+      "updatedAt": "2024-05-08T17:10:13.225Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "haveAlreadyBridged"
+      },
+      "localizedValue": {
+        "en-US": "I have already bridged",
+        "uk-UA": "Я вже бріджив"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "ZdQlRf2N1v66nb5nQgZGS",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:21:32.058Z",
+      "updatedAt": "2024-05-07T09:29:22.504Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "youUnlock"
+      },
+      "localizedValue": {
+        "en-US": "You unstake",
+        "uk-UA": "Розблокувати"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1y9DAut4HW4E6iYdArg6Jf",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:22:20.294Z",
+      "updatedAt": "2024-05-07T08:14:05.844Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "unlockTokens"
+      },
+      "localizedValue": {
+        "en-US": "Unstake tokens",
+        "uk-UA": "Розблокувати токени"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7Fzk9jDtHotlfmZKXAIXsn",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:26:53.996Z",
+      "updatedAt": "2024-05-07T08:10:44.048Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 10,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "unlockDescription"
+      },
+      "localizedValue": {
+        "en-US": "Tokens will be available to withdraw 7 days after unstaking.",
+        "uk-UA": "Токени будуть доступні для виведення через 7 днів після розблокування. Розблокування додаткових токенів скидає період очікування."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2S6yfeAPiAuH8wKnlaJAFF",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:19:51.414Z",
+      "updatedAt": "2024-05-07T08:09:29.547Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "unlock"
+      },
+      "localizedValue": {
+        "en-US": "Unstake",
+        "uk-UA": "Розблокувати"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5pJ6gjSMt5cvK2d6iCIYQu",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:28:06.376Z",
+      "updatedAt": "2024-05-07T08:06:19.828Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modeLockup"
+      },
+      "localizedValue": {
+        "en-US": "$MODE STAKING",
+        "uk-UA": "$MODE LOCKUP"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2ZpAuvE2ifkWub5sHJwDZ7",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:28:43.380Z",
+      "updatedAt": "2024-05-07T08:03:17.940Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modeLockupDescription"
+      },
+      "localizedValue": {
+        "en-US": "Stake a dollar equivalent of 25% or 50% of your Portfolio in $MODE for a Points Boost. Values are updated daily and might require time to update to changes.",
+        "uk-UA": "Заблокуйте доларовий еквівалент 25% або 50% вашого портфелю в $MODE для підвищення балів"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6l1Mf4lUbBQn5J6bw0BQ99",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:17:42.250Z",
+      "updatedAt": "2024-05-06T18:56:16.464Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "lock"
+      },
+      "localizedValue": {
+        "en-US": "Stake",
+        "uk-UA": "Заблокувати"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6fuBeE0KErz4fTccsjIVNy",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:18:26.108Z",
+      "updatedAt": "2024-05-06T18:56:09.703Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "youLock"
+      },
+      "localizedValue": {
+        "en-US": "You stake",
+        "uk-UA": "Заблокувати"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6WxOmaHpDGI60C0oaNSk7H",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:20:43.644Z",
+      "updatedAt": "2024-05-06T18:56:01.600Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "lockedBalance"
+      },
+      "localizedValue": {
+        "en-US": "Staked balance",
+        "uk-UA": "Заблокований баланс"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1lm9VHyoXpsj0OGDFCCWSc",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:26:10.699Z",
+      "updatedAt": "2024-05-06T18:53:28.296Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "lockInputError"
+      },
+      "localizedValue": {
+        "en-US": "Insufficient funds available",
+        "uk-UA": "Недостатньо коштів на балансі"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6vFRf8cgZ6ev9uAGg5VDW7",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:29:49.036Z",
+      "updatedAt": "2024-05-06T18:53:00.828Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "shareOfLockedDescription"
+      },
+      "localizedValue": {
+        "en-US": "Share of staked $MODE as a % of your Portfolio",
+        "uk-UA": "Частка заблокованого $MODE у відсотках від вашого портфелю"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "72KEBi7GTHhHAa82WCYES6",
+      "type": "Entry",
+      "createdAt": "2024-05-06T09:01:37.429Z",
+      "updatedAt": "2024-05-06T18:52:43.160Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "lockingTokens"
+      },
+      "localizedValue": {
+        "en-US": "Staking tokens",
+        "uk-UA": "Блокування токенів"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "70mnR6xZsE5bkCtL3SXBAe",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:19:56.064Z",
+      "updatedAt": "2024-05-06T10:51:57.345Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "nftsDistributed"
+      },
+      "localizedValue": {
+        "en-US": "NFTs",
+        "uk-UA": "NFT"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "79mY0j85KXGzs27Mh6Ozkf",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:30:51.809Z",
+      "updatedAt": "2024-05-06T10:36:32.584Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "howToEarn"
+      },
+      "localizedValue": {
+        "en-US": "earn",
+        "uk-UA": "заробити"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1ILXct69iUWnEBj16SWsqA",
+      "type": "Entry",
+      "createdAt": "2024-05-06T10:17:07.124Z",
+      "updatedAt": "2024-05-06T10:17:07.124Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "updateBalanceNotification"
+      },
+      "localizedValue": {
+        "en-US": "PLEASE NOTE: Token balances can take up to 20 seconds to update.",
+        "uk-UA": "ЗВЕРТАЙТЕ УВАГУ: Баланс токенів може зайняти до 20 секунд для оновлення."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2pGgHdRSvXSVi3z4c0Oy2G",
+      "type": "Entry",
+      "createdAt": "2024-05-06T10:07:26.790Z",
+      "updatedAt": "2024-05-06T10:07:26.790Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "bridgeToWithdrawals"
+      },
+      "localizedValue": {
+        "en-US": "Bridge Withdrawals",
+        "uk-UA": "Вивести кошти"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7e5thqT53dIaI9l2JL1nRI",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:32:30.711Z",
+      "updatedAt": "2024-05-05T09:35:04.511Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "currentlyInCooldown"
+      },
+      "localizedValue": {
+        "en-US": "Currently in cooldown",
+        "uk-UA": "Зараз у режимі очікування"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "56CisQitpZ1pUtqtcAx39P",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:32:57.419Z",
+      "updatedAt": "2024-05-05T09:32:57.419Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "amount"
+      },
+      "localizedValue": {
+        "en-US": "Amount",
+        "uk-UA": "Сума"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3Ems1FEB1DfLZCcm8SbB6H",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:29:16.286Z",
+      "updatedAt": "2024-05-05T09:29:16.286Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "shareOfModeDescription"
+      },
+      "localizedValue": {
+        "en-US": "Share of $MODE as a % of your Portfolio",
+        "uk-UA": "Частка $MODE у відсотках від вашого портфелю"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "gg5WfJzjXBaLxxi7rjBeL",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:25:03.946Z",
+      "updatedAt": "2024-05-05T09:25:03.946Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "withdrawing"
+      },
+      "localizedValue": {
+        "en-US": "Withdrawing",
+        "uk-UA": "Виведення"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3Ff6RpQhvXS8f3FUXHJu9v",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:24:39.612Z",
+      "updatedAt": "2024-05-05T09:24:39.612Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "readyToWithdraw"
+      },
+      "localizedValue": {
+        "en-US": "Ready to withdraw",
+        "uk-UA": "Готові до виведення"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1nxmFIs2XX71CF57DiWhlr",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:23:58.862Z",
+      "updatedAt": "2024-05-05T09:23:58.862Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "youWithdraw"
+      },
+      "localizedValue": {
+        "en-US": "You withdraw",
+        "uk-UA": "Вивести"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2XCjbApgMZTpAjpWI1ZVva",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:23:27.462Z",
+      "updatedAt": "2024-05-05T09:23:27.462Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "withdraw"
+      },
+      "localizedValue": {
+        "en-US": "Withdraw",
+        "uk-UA": "Вивести"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4n2Q1W7rodgm5bS0kJNrvI",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:23:00.425Z",
+      "updatedAt": "2024-05-05T09:23:00.425Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "unlockingTokens"
+      },
+      "localizedValue": {
+        "en-US": "Unlocking tokens",
+        "uk-UA": "Розблокування токенів"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7LpNSfrqbVQKSeAdgTjSz9",
+      "type": "Entry",
+      "createdAt": "2024-05-05T09:18:49.140Z",
+      "updatedAt": "2024-05-05T09:18:49.140Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "balance"
+      },
+      "localizedValue": {
+        "en-US": "Balance",
+        "uk-UA": "Баланс"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5ZLu6oMLHsfsdB3BK0Hc15",
+      "type": "Entry",
+      "createdAt": "2024-04-29T11:18:44.481Z",
+      "updatedAt": "2024-04-29T11:18:44.481Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "delayedPoints"
+      },
+      "localizedValue": {
+        "en-US": "Points updates are delayed today. Your assets and actions are still generating points.",
+        "uk-UA": "Оновлення балів сьогодні відкладено. Ваші активи та дії все ще генерують бали."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7jiHsrsE7aLFCxnqPDyfRF",
+      "type": "Entry",
+      "createdAt": "2024-04-27T13:37:58.450Z",
+      "updatedAt": "2024-04-27T13:37:58.450Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "bridgeToMode"
+      },
+      "localizedValue": {
+        "en-US": "Bridge to Mode",
+        "uk-UA": "Бріджити з Mode"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "r2tLdxWeMfxBl8nNW35Or",
+      "type": "Entry",
+      "createdAt": "2024-04-24T13:53:24.949Z",
+      "updatedAt": "2024-04-24T16:49:56.617Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 11,
+      "revision": 4,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "comingSoon"
+      },
+      "localizedValue": {
+        "en-US": "Coming soon",
+        "uk-UA": "Скоро зʼявиться"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2UwSzhTGdnSfu26dsZg6qm",
+      "type": "Entry",
+      "createdAt": "2024-04-19T14:45:49.995Z",
+      "updatedAt": "2024-04-22T11:55:48.124Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 15,
+      "revision": 4,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "devDropDate"
+      },
+      "localizedValue": {
+        "en-US": "DevDrop in",
+        "uk-UA": "DevDrop через"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6aYCX5wAz1WSiyCeHVuW7j",
+      "type": "Entry",
+      "createdAt": "2024-04-18T15:47:46.451Z",
+      "updatedAt": "2024-04-18T15:47:46.451Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 11,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "beActiveInTheModeEcosystem"
+      },
+      "localizedValue": {
+        "en-US": "Be active in the Mode ecosystem to earn",
+        "uk-UA": "Будь активним в екосистемі Mode, щоб заробити"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "58yJfKdY3YgIPYeZ6tN1Xx",
+      "type": "Entry",
+      "createdAt": "2024-04-18T13:00:03.855Z",
+      "updatedAt": "2024-04-18T13:00:03.855Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "addToWallet"
+      },
+      "localizedValue": {
+        "en-US": "Add to wallet",
+        "uk-UA": "Додати в гаманець"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "ct0xnpveXBo6gOW8KVtoF",
+      "type": "Entry",
+      "createdAt": "2024-04-18T11:46:39.121Z",
+      "updatedAt": "2024-04-18T11:46:39.121Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "collected"
+      },
+      "localizedValue": {
+        "en-US": "Collected",
+        "uk-UA": "Зібрано"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "129eDK3HcpLcBbChamGabQ",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:55:47.071Z",
+      "updatedAt": "2024-04-17T15:55:47.071Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "other"
+      },
+      "localizedValue": {
+        "en-US": "Other",
+        "uk-UA": "Інше"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7Kr2NSh2J6yxWNLvdeqKbY",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:55:23.918Z",
+      "updatedAt": "2024-04-17T15:55:23.918Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "lending"
+      },
+      "localizedValue": {
+        "en-US": "Lending",
+        "uk-UA": "Кредитування"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6XKxoq4hgvunpDv9oGGZnt",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:54:52.161Z",
+      "updatedAt": "2024-04-17T15:54:52.161Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "trading"
+      },
+      "localizedValue": {
+        "en-US": "Trading",
+        "uk-UA": "Трейдінг"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5ASbXEWBB3jvET3jMO671x",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:54:27.090Z",
+      "updatedAt": "2024-04-17T15:54:27.090Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "all"
+      },
+      "localizedValue": {
+        "en-US": "All",
+        "uk-UA": "Всі"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "580V8Q89OJVI4A3KtgOKaw",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:17:09.671Z",
+      "updatedAt": "2024-04-17T15:17:09.671Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "orb"
+      },
+      "localizedValue": {
+        "en-US": "Orb",
+        "uk-UA": "Орб"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1Z3M18oS1NhHeC3I1bPD9f",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:16:20.428Z",
+      "updatedAt": "2024-04-17T15:16:20.428Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "orbs"
+      },
+      "localizedValue": {
+        "en-US": "Orbs",
+        "uk-UA": "Орби"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7hPnF64dINO1xnXbkKar6Q",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:16:01.525Z",
+      "updatedAt": "2024-04-17T15:16:01.525Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "photon"
+      },
+      "localizedValue": {
+        "en-US": "Photon",
+        "uk-UA": "Фотон"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3mhBB5Mp9LzxLVwB56MUdT",
+      "type": "Entry",
+      "createdAt": "2024-04-17T15:15:31.902Z",
+      "updatedAt": "2024-04-17T15:15:31.902Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "photons"
+      },
+      "localizedValue": {
+        "en-US": "Photons",
+        "uk-UA": "Фотони"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4h124o476e9pvDzWYv64aT",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:18:33.804Z",
+      "updatedAt": "2024-04-15T13:42:59.887Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "dashboard"
+      },
+      "localizedValue": {
+        "en-US": "Dashboard",
+        "uk-UA": "Панель"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "99XSt2IJ41Ks7sox1yg2D",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:18:03.026Z",
+      "updatedAt": "2024-04-15T13:42:50.834Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "myDashboard"
+      },
+      "localizedValue": {
+        "en-US": "My Dashboard",
+        "uk-UA": "Моя панель"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1YGmaFdzes7FoBNjsbNk5m",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:39:33.291Z",
+      "updatedAt": "2024-04-15T11:39:33.291Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "dailyPtsForTVLTooltip"
+      },
+      "localizedValue": {
+        "en-US": "This is the amount of points users are awarded per ETH value of their deposit. Note that assets and dapps have unique multipliers that boost points accrual.",
+        "uk-UA": "Це кількість балів, яку нараховують юзерам за депозит в ETH. Зауважте, що активи та прикладні програми мають унікальні множники, які підвищують нарахування балів."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7n1ppr63RKroMy9dDLdwfu",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:39:09.998Z",
+      "updatedAt": "2024-04-15T11:39:09.998Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "dailyPtsForTVLTitle"
+      },
+      "localizedValue": {
+        "en-US": "Daily pts for TVL",
+        "uk-UA": "Щоденні бали за TVL"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3KoZDkGd0h5dLzSIQ1q2D6",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:38:52.108Z",
+      "updatedAt": "2024-04-15T11:38:52.108Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modePtsInCirculationTooltip"
+      },
+      "localizedValue": {
+        "en-US": "This is the total cumulative amount of points that have been issued to all participants.",
+        "uk-UA": "Це загальна кумулятивна сума балів, яка була нарахована всім учасникам."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7ocpA3SAoU6noK9HgyPrOD",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:38:22.590Z",
+      "updatedAt": "2024-04-15T11:38:22.590Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modePtsInCirculationTitle"
+      },
+      "localizedValue": {
+        "en-US": "Mode Pts in circulation",
+        "uk-UA": "Бали Mode в обігу"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "27d22u3hGUcSiGZMGCYgwb",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:38:03.765Z",
+      "updatedAt": "2024-04-15T11:38:03.765Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "referredBy"
+      },
+      "localizedValue": {
+        "en-US": "You've been referred by:",
+        "uk-UA": "Вас запросив:"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1soJFYMtNwlbqREOBK52fp",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:37:44.970Z",
+      "updatedAt": "2024-04-15T11:37:44.970Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "continue"
+      },
+      "localizedValue": {
+        "en-US": "Continue",
+        "uk-UA": "Продовжити"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "FNUpBYZ8Ja075KA7Nzjud",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:36:44.013Z",
+      "updatedAt": "2024-04-15T11:36:44.013Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "warningModalTitle"
+      },
+      "localizedValue": {
+        "en-US": "Warning",
+        "uk-UA": "Увага"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "g5UbIPYMMZBroxxhPVpKF",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:36:26.317Z",
+      "updatedAt": "2024-04-15T11:36:26.317Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "updatesTooltip"
+      },
+      "localizedValue": {
+        "en-US": "Due to data processing time and to provide some time for manual verification, there is a gap between your onchain activity and the points total on your dashboard. If you just performed an action, check in the next 24 hours to see your points going up.",
+        "uk-UA": "Через тривалий час обробки даних і щоб надати час для перевірки вручну, існує проміжок між вашою активністю в мережі та кількістю балів на вашій інформаційній панелі. Якщо ви щойно виконали дію, перевірте у наступні 24 години, що ваші бали збільшилися."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "ugZBpV0VuAEGGDTS7dNyR",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:35:34.230Z",
+      "updatedAt": "2024-04-15T11:35:34.230Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "restakingBannersWarning"
+      },
+      "localizedValue": {
+        "en-US": "These are third party apps on the list. Always DYOR and use this info at your own risk.",
+        "uk-UA": "Це програми сторонніх розробників. Використовуйте їх на свій страх і ризик."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "92OLoiqhNk4P4BzeD6rkJ",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:35:15.776Z",
+      "updatedAt": "2024-04-15T11:35:15.776Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "thirdPartyBridgeDesc"
+      },
+      "localizedValue": {
+        "en-US": "3rd party bridge that can be used for bridging multiple tokens.",
+        "uk-UA": "Сторонній бридж для багатьох токенів."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1wMp4fp1jGpiEHmZaiKi3Q",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:34:54.964Z",
+      "updatedAt": "2024-04-15T11:34:54.964Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modeBridgeDesc"
+      },
+      "localizedValue": {
+        "en-US": "Native bridge that you can use for any token.",
+        "uk-UA": "Нативний бридж для будь-якого токена."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3zHHRWOB6zMfBJIslEYn4x",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:34:32.993Z",
+      "updatedAt": "2024-04-15T11:34:32.993Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "withBuffer"
+      },
+      "localizedValue": {
+        "en-US": "with a 24hr buffer",
+        "uk-UA": "з 24год буфером"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "bYeVt17w8YCugyALl8OGL",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:34:09.804Z",
+      "updatedAt": "2024-04-15T11:34:09.804Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "pts"
+      },
+      "localizedValue": {
+        "en-US": "Pts",
+        "uk-UA": "Pts"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1S9KFAeDJjdPZ3v3R6RRBw",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:33:51.461Z",
+      "updatedAt": "2024-04-15T11:33:51.461Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "referYourFriendToMoveUp"
+      },
+      "localizedValue": {
+        "en-US": "Refer your friend to move up",
+        "uk-UA": "Запроси друзів, щоб піднятися вгору"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6ZET6sBIvWiM8dUwhQCxEK",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:32:48.775Z",
+      "updatedAt": "2024-04-15T11:32:48.775Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "noDataYet"
+      },
+      "localizedValue": {
+        "en-US": "No data yet",
+        "uk-UA": "Hемає данних"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "71wknAJab8zZwfFnImorTN",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:32:14.287Z",
+      "updatedAt": "2024-04-15T11:32:14.287Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "participant"
+      },
+      "localizedValue": {
+        "en-US": "Participant",
+        "uk-UA": "Учасник"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "65gCFURbrrjaHJMZr1OFwX",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:31:54.555Z",
+      "updatedAt": "2024-04-15T11:31:54.555Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "modePts"
+      },
+      "localizedValue": {
+        "en-US": "Mode pts",
+        "uk-UA": "Mode бали"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6vLb3qQf38hMIzItnoHbIP",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:31:28.219Z",
+      "updatedAt": "2024-04-15T11:31:28.219Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "description"
+      },
+      "localizedValue": {
+        "en-US": "description",
+        "uk-UA": "опис"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "gDm8nyYe3UOlcos9tdiVJ",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:31:08.205Z",
+      "updatedAt": "2024-04-15T11:31:08.205Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "action"
+      },
+      "localizedValue": {
+        "en-US": "action",
+        "uk-UA": "дія"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1vXJt1PbWyT05r5eybuWEl",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:30:25.479Z",
+      "updatedAt": "2024-04-15T11:30:25.479Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "inTotalPoints"
+      },
+      "localizedValue": {
+        "en-US": "in total points",
+        "uk-UA": "у сумі балів"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "01qMxHfjWwHBEoGQ8rToye",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:29:15.387Z",
+      "updatedAt": "2024-04-15T11:29:15.387Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "pointsAreIndexing"
+      },
+      "localizedValue": {
+        "en-US": "Points are indexing",
+        "uk-UA": "Бали індексуються"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7wcPErtlJsgVEfGTXxVFAo",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:28:47.892Z",
+      "updatedAt": "2024-04-15T11:28:47.892Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "learnMore"
+      },
+      "localizedValue": {
+        "en-US": "learn more",
+        "uk-UA": "дізнатися більше"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3IS5GdK12GSau8jdlYgTgc",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:28:21.223Z",
+      "updatedAt": "2024-04-15T11:28:21.223Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "restake"
+      },
+      "localizedValue": {
+        "en-US": "restake",
+        "uk-UA": "переставити"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4kpNW59fNtEXdjcIDmkfjA",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:26:21.083Z",
+      "updatedAt": "2024-04-15T11:26:21.083Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "pointsBoost"
+      },
+      "localizedValue": {
+        "en-US": "Daily points",
+        "uk-UA": "Щоденні бали"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5wX15W06oxA7ckPldfSiJi",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:25:08.386Z",
+      "updatedAt": "2024-04-15T11:25:08.386Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "pointsTooltip"
+      },
+      "localizedValue": {
+        "en-US": "These are your total points. They are being recalculated regularly, but it might take some time for your onchain activity to be included. New dapps take some time to be indexed, you can see their status below.",
+        "uk-UA": "Це ваші загальні бали. Вони регулярно перераховуються, але може знадобитися деякий час, щоб включити вашу активність у мережі. Для індексації нових програм потрібен деякий час, ви можете побачити їхній статус нижче."
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7iKD10fG2Mz1VAX2yenJye",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:24:32.561Z",
+      "updatedAt": "2024-04-15T11:24:32.561Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "referralLink"
+      },
+      "localizedValue": {
+        "en-US": "referral link",
+        "uk-UA": "реферальне посилання"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2MtM0oaayJVYVJI1z9SdeO",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:24:02.395Z",
+      "updatedAt": "2024-04-15T11:24:02.395Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "referredUsers"
+      },
+      "localizedValue": {
+        "en-US": "referred users",
+        "uk-UA": "запрошені користувачі"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2G0vTIAN0XDhPV7eHbcWDI",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:23:31.555Z",
+      "updatedAt": "2024-04-15T11:23:31.555Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "referredPts"
+      },
+      "localizedValue": {
+        "en-US": "referred Pts",
+        "uk-UA": "реферальні бали"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7yoxDwVLfiUdlkhPDIuBdz",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:23:02.722Z",
+      "updatedAt": "2024-04-15T11:23:02.722Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "daily"
+      },
+      "localizedValue": {
+        "en-US": "daily",
+        "uk-UA": "щодня"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2ADg7fHaopRr94g3GyvsT1",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:22:37.030Z",
+      "updatedAt": "2024-04-15T11:22:37.030Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "updates"
+      },
+      "localizedValue": {
+        "en-US": "updates",
+        "uk-UA": "оновлення"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6PzfPkI8x73OZGSAqBuhdL",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:22:15.640Z",
+      "updatedAt": "2024-04-15T11:22:15.640Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "leaderboardPosition"
+      },
+      "localizedValue": {
+        "en-US": "leaderboard position",
+        "uk-UA": "позиція в таблиці лідерів"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3w6KCRZaU2zUZC7QM4V7qQ",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:21:40.290Z",
+      "updatedAt": "2024-04-15T11:21:40.290Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "points"
+      },
+      "localizedValue": {
+        "en-US": "points",
+        "uk-UA": "бали"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4i3eCVLEH3tTQ0WXMXPGsb",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:21:13.364Z",
+      "updatedAt": "2024-04-15T11:21:13.364Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "top100Participants"
+      },
+      "localizedValue": {
+        "en-US": "participants",
+        "uk-UA": "учасників"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "onlBDdkTdX93eELEjcyYr",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:20:41.245Z",
+      "updatedAt": "2024-04-15T11:20:41.245Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "leaderboard"
+      },
+      "localizedValue": {
+        "en-US": "Leaderboard",
+        "uk-UA": " Таблиця лідерів"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1hS5uQ7DD8PqMHWgK2vCcF",
+      "type": "Entry",
+      "createdAt": "2024-04-15T11:18:55.561Z",
+      "updatedAt": "2024-04-15T11:18:55.561Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "localizedString"
+        }
+      }
+    },
+    "fields": {
+      "name": {
+        "en-US": "assets"
+      },
+      "localizedValue": {
+        "en-US": "Assets",
+        "uk-UA": "Активи"
+      }
+    }
+  }
+]

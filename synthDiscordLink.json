@@ -1,0 +1,41 @@
+[
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6PAtlN6Ad3nEC3d47sUJWF",
+      "type": "Entry",
+      "createdAt": "2025-05-07T14:06:22.376Z",
+      "updatedAt": "2025-11-13T17:09:46.101Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 30,
+      "revision": 15,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "synthDiscordLink"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "url": "https://discord.gg/gnt8sFMdg6"
+    }
+  }
+]

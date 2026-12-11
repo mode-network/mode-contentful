@@ -1,0 +1,1836 @@
+[
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1OPiSZ0KLpq6jvyyLxXbMW",
+      "type": "Entry",
+      "createdAt": "2025-08-05T19:53:07.756Z",
+      "updatedAt": "2025-08-05T19:53:07.756Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "discoverPage"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "type": "Trade Terminal",
+      "items": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4wSC01MvAgkzhJoZPGf2B8",
+            "type": "Entry",
+            "createdAt": "2025-04-14T12:16:44.922Z",
+            "updatedAt": "2025-04-17T15:46:24.693Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 20,
+            "revision": 4,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "What's the probability that BTC will increase 5% today?",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "2ouaTliuY3qihwWQ87e9yC",
+                "type": "Asset",
+                "createdAt": "2025-04-14T12:15:35.302Z",
+                "updatedAt": "2025-04-14T12:15:35.302Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Synth pahts",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/2ouaTliuY3qihwWQ87e9yC/photo_2025-04-14_14-14-37.jpg",
+                  "details": {
+                    "size": 441239,
+                    "image": {
+                      "width": 1280,
+                      "height": 627
+                    }
+                  },
+                  "fileName": "photo_2025-04-14_14-14-37.jpg",
+                  "contentType": "image/jpeg"
+                }
+              }
+            },
+            "description": "Explore Synth price predictions of BTC, see price paths and discuss probabilities.",
+            "label": "New"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "6LFOTLQrwCNorm3Iirmj0c",
+            "type": "Entry",
+            "createdAt": "2025-04-15T12:20:19.728Z",
+            "updatedAt": "2025-05-12T15:08:33.926Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 11,
+            "revision": 4,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Open a long position on BTC using Mode trade",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "7MMjtbWfDukH2LDIXFalP5",
+                "type": "Asset",
+                "createdAt": "2024-11-06T10:07:45.874Z",
+                "updatedAt": "2025-05-14T14:47:08.537Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 7,
+                "revision": 2,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "dapp banner qui",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/7MMjtbWfDukH2LDIXFalP5/Frame_1597885608.png",
+                  "details": {
+                    "size": 925192,
+                    "image": {
+                      "width": 1920,
+                      "height": 1080
+                    }
+                  },
+                  "fileName": "Frame 1597885608.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "label": "New",
+            "icon": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "70wvA3N2vk12htSQXBKN2D",
+                "type": "Asset",
+                "createdAt": "2025-04-14T12:16:37.231Z",
+                "updatedAt": "2025-04-14T12:16:37.231Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Stoks icon",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/70wvA3N2vk12htSQXBKN2D/Component_1.svg",
+                  "details": {
+                    "size": 348,
+                    "image": {
+                      "width": 20,
+                      "height": 20
+                    }
+                  },
+                  "fileName": "Component 1.svg",
+                  "contentType": "image/svg+xml"
+                }
+              }
+            }
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "66ELZDof0ObexwQvy7lI30",
+            "type": "Entry",
+            "createdAt": "2025-04-15T12:27:42.033Z",
+            "updatedAt": "2025-05-12T15:08:23.971Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 10,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Open a short position on ETH using Mode trade",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "bvq1zb9jvrjyJnx4ca3Mw",
+                "type": "Asset",
+                "createdAt": "2024-11-06T10:33:25.730Z",
+                "updatedAt": "2025-05-14T14:48:33.996Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 7,
+                "revision": 2,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "dapp banner allo",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/bvq1zb9jvrjyJnx4ca3Mw/mascarenhas9965_Mountain_futuristic_noir_landscape_with_yello_2553b526-712f-40d1-8a7e-dbf328a4e3d2_3_1.png",
+                  "details": {
+                    "size": 3374356,
+                    "image": {
+                      "width": 2294,
+                      "height": 1285
+                    }
+                  },
+                  "fileName": "mascarenhas9965_Mountain_futuristic_noir_landscape_with_yello_2553b526-712f-40d1-8a7e-dbf328a4e3d2_3 1.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "label": "New"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "2pGhEFcz0mhaSL1rw1NRqi",
+            "type": "Entry",
+            "createdAt": "2025-04-15T12:28:11.431Z",
+            "updatedAt": "2025-05-12T15:07:11.787Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 11,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Bridge USDC from Base to Mode",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "jYSKRPTc72PXqO8zhh5Xq",
+                "type": "Asset",
+                "createdAt": "2024-10-22T16:44:07.175Z",
+                "updatedAt": "2025-05-14T14:49:50.604Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 11,
+                "revision": 3,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "dapp banner xl",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/jYSKRPTc72PXqO8zhh5Xq/Group_1597882640.png",
+                  "details": {
+                    "size": 52782,
+                    "image": {
+                      "width": 1920,
+                      "height": 1080
+                    }
+                  },
+                  "fileName": "Group 1597882640.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "icon": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "70wvA3N2vk12htSQXBKN2D",
+                "type": "Asset",
+                "createdAt": "2025-04-14T12:16:37.231Z",
+                "updatedAt": "2025-04-14T12:16:37.231Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Stoks icon",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/70wvA3N2vk12htSQXBKN2D/Component_1.svg",
+                  "details": {
+                    "size": 348,
+                    "image": {
+                      "width": 20,
+                      "height": 20
+                    }
+                  },
+                  "fileName": "Component 1.svg",
+                  "contentType": "image/svg+xml"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2OwJszeLLKmrx9gdYxmPRl",
+      "type": "Entry",
+      "createdAt": "2025-04-14T15:31:53.172Z",
+      "updatedAt": "2025-05-19T12:25:44.523Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 18,
+      "revision": 8,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "discoverPage"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "type": "Mode Terminal",
+      "items": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4wSC01MvAgkzhJoZPGf2B8",
+            "type": "Entry",
+            "createdAt": "2025-04-14T12:16:44.922Z",
+            "updatedAt": "2025-04-17T15:46:24.693Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 20,
+            "revision": 4,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "What's the probability that BTC will increase 5% today?",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "2ouaTliuY3qihwWQ87e9yC",
+                "type": "Asset",
+                "createdAt": "2025-04-14T12:15:35.302Z",
+                "updatedAt": "2025-04-14T12:15:35.302Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Synth pahts",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/2ouaTliuY3qihwWQ87e9yC/photo_2025-04-14_14-14-37.jpg",
+                  "details": {
+                    "size": 441239,
+                    "image": {
+                      "width": 1280,
+                      "height": 627
+                    }
+                  },
+                  "fileName": "photo_2025-04-14_14-14-37.jpg",
+                  "contentType": "image/jpeg"
+                }
+              }
+            },
+            "description": "Explore Synth price predictions of BTC, see price paths and discuss probabilities.",
+            "label": "New"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4EBF3mYcurteCGRHxnwmRJ",
+            "type": "Entry",
+            "createdAt": "2025-04-15T10:56:00.668Z",
+            "updatedAt": "2025-04-15T10:56:00.668Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 4,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Swap $100 in ETH to USDC on Mode",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "7DGEb7JcTY3NYFwIdUftnq",
+                "type": "Asset",
+                "createdAt": "2025-04-15T10:55:17.692Z",
+                "updatedAt": "2025-05-14T14:42:51.811Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 13,
+                "revision": 3,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Swap bg image",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/7DGEb7JcTY3NYFwIdUftnq/magnifics_upscale-Q78dN0xvvj9S9xgcsiYq-ivanosalonia_httpss.mj_1.png",
+                  "details": {
+                    "size": 2966533,
+                    "image": {
+                      "width": 2732,
+                      "height": 1675
+                    }
+                  },
+                  "fileName": "magnifics_upscale-Q78dN0xvvj9S9xgcsiYq-ivanosalonia_httpss.mj 1.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "icon": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "4rEgbynCuAhDNsI7XQWOoP",
+                "type": "Asset",
+                "createdAt": "2025-04-10T12:35:07.163Z",
+                "updatedAt": "2025-04-10T12:35:07.163Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "trade-icon",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/4rEgbynCuAhDNsI7XQWOoP/left-right-arrows.svg",
+                  "details": {
+                    "size": 451,
+                    "image": {
+                      "width": 14,
+                      "height": 14
+                    }
+                  },
+                  "fileName": "left-right-arrows.svg",
+                  "contentType": "image/svg+xml"
+                }
+              }
+            }
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "nvKcFzCbjH9d7Bg5t9ig3",
+            "type": "Entry",
+            "createdAt": "2025-04-15T11:18:28.595Z",
+            "updatedAt": "2025-05-12T15:06:41.153Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 12,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Stake all my MODE tokens for veMODE",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "6EIRCCGelNQejkSwKE4KPV",
+                "type": "Asset",
+                "createdAt": "2024-11-27T15:36:59.430Z",
+                "updatedAt": "2025-05-14T14:44:14.492Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 7,
+                "revision": 2,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "dapp banner ax",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/6EIRCCGelNQejkSwKE4KPV/Group_1597882639.png",
+                  "details": {
+                    "size": 476420,
+                    "image": {
+                      "width": 1511,
+                      "height": 940
+                    }
+                  },
+                  "fileName": "Group 1597882639.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "icon": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "4rEgbynCuAhDNsI7XQWOoP",
+                "type": "Asset",
+                "createdAt": "2025-04-10T12:35:07.163Z",
+                "updatedAt": "2025-04-10T12:35:07.163Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "trade-icon",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/4rEgbynCuAhDNsI7XQWOoP/left-right-arrows.svg",
+                  "details": {
+                    "size": 451,
+                    "image": {
+                      "width": 14,
+                      "height": 14
+                    }
+                  },
+                  "fileName": "left-right-arrows.svg",
+                  "contentType": "image/svg+xml"
+                }
+              }
+            }
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "6LFOTLQrwCNorm3Iirmj0c",
+            "type": "Entry",
+            "createdAt": "2025-04-15T12:20:19.728Z",
+            "updatedAt": "2025-05-12T15:08:33.926Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 11,
+            "revision": 4,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Open a long position on BTC using Mode trade",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "7MMjtbWfDukH2LDIXFalP5",
+                "type": "Asset",
+                "createdAt": "2024-11-06T10:07:45.874Z",
+                "updatedAt": "2025-05-14T14:47:08.537Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 7,
+                "revision": 2,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "dapp banner qui",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/7MMjtbWfDukH2LDIXFalP5/Frame_1597885608.png",
+                  "details": {
+                    "size": 925192,
+                    "image": {
+                      "width": 1920,
+                      "height": 1080
+                    }
+                  },
+                  "fileName": "Frame 1597885608.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "label": "New",
+            "icon": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "70wvA3N2vk12htSQXBKN2D",
+                "type": "Asset",
+                "createdAt": "2025-04-14T12:16:37.231Z",
+                "updatedAt": "2025-04-14T12:16:37.231Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Stoks icon",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/70wvA3N2vk12htSQXBKN2D/Component_1.svg",
+                  "details": {
+                    "size": 348,
+                    "image": {
+                      "width": 20,
+                      "height": 20
+                    }
+                  },
+                  "fileName": "Component 1.svg",
+                  "contentType": "image/svg+xml"
+                }
+              }
+            }
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "66ELZDof0ObexwQvy7lI30",
+            "type": "Entry",
+            "createdAt": "2025-04-15T12:27:42.033Z",
+            "updatedAt": "2025-05-12T15:08:23.971Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 10,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Open a short position on ETH using Mode trade",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "bvq1zb9jvrjyJnx4ca3Mw",
+                "type": "Asset",
+                "createdAt": "2024-11-06T10:33:25.730Z",
+                "updatedAt": "2025-05-14T14:48:33.996Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 7,
+                "revision": 2,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "dapp banner allo",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/bvq1zb9jvrjyJnx4ca3Mw/mascarenhas9965_Mountain_futuristic_noir_landscape_with_yello_2553b526-712f-40d1-8a7e-dbf328a4e3d2_3_1.png",
+                  "details": {
+                    "size": 3374356,
+                    "image": {
+                      "width": 2294,
+                      "height": 1285
+                    }
+                  },
+                  "fileName": "mascarenhas9965_Mountain_futuristic_noir_landscape_with_yello_2553b526-712f-40d1-8a7e-dbf328a4e3d2_3 1.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "label": "New"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "2pGhEFcz0mhaSL1rw1NRqi",
+            "type": "Entry",
+            "createdAt": "2025-04-15T12:28:11.431Z",
+            "updatedAt": "2025-05-12T15:07:11.787Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 11,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Bridge USDC from Base to Mode",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "jYSKRPTc72PXqO8zhh5Xq",
+                "type": "Asset",
+                "createdAt": "2024-10-22T16:44:07.175Z",
+                "updatedAt": "2025-05-14T14:49:50.604Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 11,
+                "revision": 3,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "dapp banner xl",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/jYSKRPTc72PXqO8zhh5Xq/Group_1597882640.png",
+                  "details": {
+                    "size": 52782,
+                    "image": {
+                      "width": 1920,
+                      "height": 1080
+                    }
+                  },
+                  "fileName": "Group 1597882640.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "icon": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "70wvA3N2vk12htSQXBKN2D",
+                "type": "Asset",
+                "createdAt": "2025-04-14T12:16:37.231Z",
+                "updatedAt": "2025-04-14T12:16:37.231Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Stoks icon",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/70wvA3N2vk12htSQXBKN2D/Component_1.svg",
+                  "details": {
+                    "size": 348,
+                    "image": {
+                      "width": 20,
+                      "height": 20
+                    }
+                  },
+                  "fileName": "Component 1.svg",
+                  "contentType": "image/svg+xml"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "74ZiLeZK7N7U9vrXe8VAQm",
+      "type": "Entry",
+      "createdAt": "2025-04-14T15:32:12.597Z",
+      "updatedAt": "2025-04-22T16:51:15.247Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 17,
+      "revision": 4,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "discoverPage"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "type": "Synth Terminal",
+      "items": [
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4wSC01MvAgkzhJoZPGf2B8",
+            "type": "Entry",
+            "createdAt": "2025-04-14T12:16:44.922Z",
+            "updatedAt": "2025-04-17T15:46:24.693Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 20,
+            "revision": 4,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "What's the probability that BTC will increase 5% today?",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "2ouaTliuY3qihwWQ87e9yC",
+                "type": "Asset",
+                "createdAt": "2025-04-14T12:15:35.302Z",
+                "updatedAt": "2025-04-14T12:15:35.302Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 4,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Synth pahts",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/2ouaTliuY3qihwWQ87e9yC/photo_2025-04-14_14-14-37.jpg",
+                  "details": {
+                    "size": 441239,
+                    "image": {
+                      "width": 1280,
+                      "height": 627
+                    }
+                  },
+                  "fileName": "photo_2025-04-14_14-14-37.jpg",
+                  "contentType": "image/jpeg"
+                }
+              }
+            },
+            "description": "Explore Synth price predictions of BTC, see price paths and discuss probabilities.",
+            "label": "New"
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "2n6VgSm9i2jLvD2sOOsbuf",
+            "type": "Entry",
+            "createdAt": "2025-04-16T11:04:19.737Z",
+            "updatedAt": "2025-04-16T11:04:19.737Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 7,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Who are the top miners on Synth?",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "3JuModDTaY5nMj5uxWvx7x",
+                "type": "Asset",
+                "createdAt": "2025-04-16T11:04:32.193Z",
+                "updatedAt": "2025-04-16T11:04:32.193Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 8,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "image",
+                "description": "real time CRPS values for miners on Synth ",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/3JuModDTaY5nMj5uxWvx7x/image.png",
+                  "details": {
+                    "size": 301288,
+                    "image": {
+                      "width": 2008,
+                      "height": 974
+                    }
+                  },
+                  "fileName": "image.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "description": "Show real time miner performance on the subnet "
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3an9dS7lKmVxR55spCWN8c",
+            "type": "Entry",
+            "createdAt": "2025-04-16T11:04:46.386Z",
+            "updatedAt": "2025-04-16T11:04:46.386Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 8,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "What's the liquidation probability for my perps positions?",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "4dkYeGvx2fGZroUxPIy8fz",
+                "type": "Asset",
+                "createdAt": "2025-04-16T11:04:42.708Z",
+                "updatedAt": "2025-04-16T11:04:42.708Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 6,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "perps trading liquidation probabilities insight page ",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/4dkYeGvx2fGZroUxPIy8fz/image.png",
+                  "details": {
+                    "size": 191070,
+                    "image": {
+                      "width": 1858,
+                      "height": 1054
+                    }
+                  },
+                  "fileName": "image.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "description": "check real time perps liquidation probabilities "
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "2YrH6KDEmaOYIFUkcDNefs",
+            "type": "Entry",
+            "createdAt": "2025-04-16T11:04:57.695Z",
+            "updatedAt": "2025-04-16T11:04:57.695Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 6,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Plot me the histogram of BTC predictions in the next 24 hours ",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "3s04xSlUMnN1mYsIWnBthW",
+                "type": "Asset",
+                "createdAt": "2025-04-16T11:04:54.416Z",
+                "updatedAt": "2025-04-16T11:04:54.416Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 3,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "image",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/3s04xSlUMnN1mYsIWnBthW/image.png",
+                  "details": {
+                    "size": 97662,
+                    "image": {
+                      "width": 1130,
+                      "height": 738
+                    }
+                  },
+                  "fileName": "image.png",
+                  "contentType": "image/png"
+                }
+              }
+            }
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4HNKv5hRUhAJkFLPgziif0",
+            "type": "Entry",
+            "createdAt": "2025-04-16T11:05:36.269Z",
+            "updatedAt": "2025-04-22T16:52:14.711Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 9,
+            "revision": 3,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "Looking into the future 24 hours volatility ",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "1ZwfVKU80i76dbguiIPrUE",
+                "type": "Asset",
+                "createdAt": "2025-04-22T16:52:10.226Z",
+                "updatedAt": "2025-04-22T16:52:10.226Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 3,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Screenshot 2025-04-21 at 11.04.26 AM",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/1ZwfVKU80i76dbguiIPrUE/Screenshot_2025-04-21_at_11.04.26_AM.png",
+                  "details": {
+                    "size": 497220,
+                    "image": {
+                      "width": 2470,
+                      "height": 1520
+                    }
+                  },
+                  "fileName": "Screenshot 2025-04-21 at 11.04.26 AM.png",
+                  "contentType": "image/png"
+                }
+              }
+            }
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "7eeZz1zAWDhmjo3wZeRe48",
+            "type": "Entry",
+            "createdAt": "2025-04-22T16:47:45.718Z",
+            "updatedAt": "2025-04-22T16:48:28.134Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 10,
+            "revision": 2,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "How much should I pay for at the money BTC options? ",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "34uuwrT1Hgx2if0wfJQqXP",
+                "type": "Asset",
+                "createdAt": "2025-04-22T16:47:37.788Z",
+                "updatedAt": "2025-04-22T16:47:37.788Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 5,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Synth Options Pricing ",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/34uuwrT1Hgx2if0wfJQqXP/Screenshot_2025-04-21_at_11.36.51_AM.png",
+                  "details": {
+                    "size": 60119,
+                    "image": {
+                      "width": 945,
+                      "height": 527
+                    }
+                  },
+                  "fileName": "Screenshot 2025-04-21 at 11.36.51 AM.png",
+                  "contentType": "image/png"
+                }
+              }
+            },
+            "description": "Discover the fair pricing for BTC options "
+          }
+        },
+        {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3rCbSwKae41LKFojApEQTZ",
+            "type": "Entry",
+            "createdAt": "2025-04-22T16:51:00.359Z",
+            "updatedAt": "2025-04-22T16:51:00.359Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 7,
+            "revision": 1,
+            "contentType": {
+              "sys": {
+                "type": "Link",
+                "linkType": "ContentType",
+                "id": "discoverPageItem"
+              }
+            },
+            "locale": "en-US"
+          },
+          "fields": {
+            "title": "What is the best BTC liquidity range on Uniswap to maximize my return?",
+            "image": {
+              "metadata": {
+                "tags": [],
+                "concepts": []
+              },
+              "sys": {
+                "space": {
+                  "sys": {
+                    "type": "Link",
+                    "linkType": "Space",
+                    "id": "sgg539jn1u5u"
+                  }
+                },
+                "id": "1j1GFO7dzkd1tB6yQPYklO",
+                "type": "Asset",
+                "createdAt": "2025-04-22T16:50:51.947Z",
+                "updatedAt": "2025-04-22T16:50:51.947Z",
+                "environment": {
+                  "sys": {
+                    "id": "master",
+                    "type": "Link",
+                    "linkType": "Environment"
+                  }
+                },
+                "publishedVersion": 3,
+                "revision": 1,
+                "locale": "en-US"
+              },
+              "fields": {
+                "title": "Screenshot 2025-04-21 at 11.32.35 AM",
+                "description": "",
+                "file": {
+                  "url": "//mode-contentful.vercel.app/assets/1j1GFO7dzkd1tB6yQPYklO/Screenshot_2025-04-21_at_11.32.35_AM.png",
+                  "details": {
+                    "size": 199284,
+                    "image": {
+                      "width": 1870,
+                      "height": 1094
+                    }
+                  },
+                  "fileName": "Screenshot 2025-04-21 at 11.32.35 AM.png",
+                  "contentType": "image/png"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+]

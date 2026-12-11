@@ -1,0 +1,5781 @@
+[
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "Ky1k9trEiWPZvX0Piq7FR",
+      "type": "Entry",
+      "createdAt": "2025-05-16T11:00:02.734Z",
+      "updatedAt": "2025-05-16T11:00:02.734Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP! "
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before August 20th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/93e36df5-7e7c-43d2-a3f8-7a814362e899"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5iJ3POqAPLYK3uCSEH6P0s",
+      "type": "Entry",
+      "createdAt": "2025-05-02T11:00:04.338Z",
+      "updatedAt": "2025-05-02T11:00:04.338Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "It's time to claim your OP! "
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility and claim your OP before May 16th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/fd9a5b78-bd4f-4d2c-aaf0-56c67aee66c1"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7oho1MapecRWF80VnamTfw",
+      "type": "Entry",
+      "createdAt": "2025-04-18T11:00:02.326Z",
+      "updatedAt": "2025-04-18T11:00:02.326Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "It's time to claim your OP! "
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility and claim your OP before April 30th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/a0edf65d-b231-48ff-9038-df812d107be5"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2kg2Z5f3ZoLCfHx2Ecu4u7",
+      "type": "Entry",
+      "createdAt": "2025-04-04T11:00:03.134Z",
+      "updatedAt": "2025-04-04T11:00:03.134Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP! "
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before April 30th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/0185c4bf-480e-4d26-8e12-def7c593fa1e"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "22lV1BOfTOVGInHxHkHGT7",
+      "type": "Entry",
+      "createdAt": "2025-03-21T11:00:02.417Z",
+      "updatedAt": "2025-03-21T11:00:02.417Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "It's time to claim your OP! "
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility and claim your OP before April 30th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/954c44a8-47dc-4f42-80ed-5460199a5a61"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3pZ1vdrePXdfiQYBMnnX3x",
+      "type": "Entry",
+      "createdAt": "2025-03-07T11:00:01.871Z",
+      "updatedAt": "2025-03-07T11:00:01.871Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP! "
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before April 30th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/462000a6-e765-4731-9970-0f61dabf8604"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7gCiiOVCqylQGon5CNTYiJ",
+      "type": "Entry",
+      "createdAt": "2025-02-21T11:00:02.606Z",
+      "updatedAt": "2025-02-21T11:00:02.606Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for Epoch 3"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility and claim your OP before April 30th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/c22e2f6f-1c75-47b6-9945-d9d0a12338c2"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6bK24YcoNN4s5GOhjsQbro",
+      "type": "Entry",
+      "createdAt": "2025-02-07T11:00:02.279Z",
+      "updatedAt": "2025-02-07T11:00:02.279Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "It's time to claim your OP!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility and claim your OP before April 30th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/8f61e948-efb6-4e5b-ae9b-da61ceb2b74a"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "hCGdOekx74SxyXZazlWb1",
+      "type": "Entry",
+      "createdAt": "2025-01-24T11:00:04.454Z",
+      "updatedAt": "2025-01-24T11:00:04.454Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 9,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim OP for S4, Epoch 1 open"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility and claim your OP before April 30th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/164167bc-91ff-4343-85df-9c191ed08275"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7DDAD7VMUYbeZuYcqClQ56",
+      "type": "Entry",
+      "createdAt": "2025-01-18T17:00:02.546Z",
+      "updatedAt": "2025-01-18T17:00:02.546Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 24,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Top 1k Season 2 vesting"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "1u7rvAsx5TswNMiMQERAX7",
+            "type": "Asset",
+            "createdAt": "2024-08-05T17:34:32.629Z",
+            "updatedAt": "2024-08-05T17:34:32.629Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "unlock"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/1u7rvAsx5TswNMiMQERAX7/unlock.svg",
+                "details": {
+                  "size": 443,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "unlock.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Secure your claim before April 18, and stream Mode tokens in the next 90 days"
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/24b4f66c-0ae5-460e-818a-1f9ba0abaffe"
+      },
+      "category": {
+        "en-US": [
+          "Claim"
+        ]
+      },
+      "isSelectedUsersGroup": {
+        "en-US": true
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "306GbvU10An32p2RtFimiY",
+      "type": "Entry",
+      "createdAt": "2025-01-10T11:00:04.007Z",
+      "updatedAt": "2025-01-10T11:00:04.007Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Staked Mode? Voted? Claim OP!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before January 31 2025, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/1b767fd2-7633-4976-944e-6a95007b77a4"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6muADsgGQ3ik2rwvClF2Jr",
+      "type": "Entry",
+      "createdAt": "2024-12-27T11:00:02.612Z",
+      "updatedAt": "2024-12-27T11:00:02.612Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Epoch #5 - Claim your OP!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before January 31 2025, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/84d046d7-2663-4b5d-8ad7-7daa94f3355e"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "68E9EW4yKlAO0vYRQiDZNa",
+      "type": "Entry",
+      "createdAt": "2024-12-13T11:00:03.981Z",
+      "updatedAt": "2024-12-13T11:00:03.981Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Epoch #4 - Claim your OP!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before January 31 2025, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/4d75b0ca-0c13-49de-90e7-988faa451654"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4nrA4XLklz3FR8wUjxesEr",
+      "type": "Entry",
+      "createdAt": "2024-11-29T11:00:03.387Z",
+      "updatedAt": "2024-11-29T11:00:03.387Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Epoch #3 - Claim your OP!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before January 31 2025, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/0aa5f701-895e-4118-96c3-79d64528ef70"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5S1UsKpLzbQ9P6qxo4nGCv",
+      "type": "Entry",
+      "createdAt": "2024-11-21T15:44:55.553Z",
+      "updatedAt": "2024-11-21T15:44:55.553Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 11,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "AI Agents have arrived"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "5dWBJjKanWhNrhCPlk498N",
+            "type": "Asset",
+            "createdAt": "2024-11-04T16:38:51.143Z",
+            "updatedAt": "2024-11-04T16:38:51.143Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "newsai"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/5dWBJjKanWhNrhCPlk498N/newsai.svg",
+                "details": {
+                  "size": 16535,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "newsai.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Experience the future of blockchain with AI-powered Agents. Explore the App Store now."
+      },
+      "link": {
+        "en-US": "https://app.mode.network/ai/"
+      },
+      "category": {
+        "en-US": [
+          "AI"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3t8T0P096KOzYYWRqSos6j",
+      "type": "Entry",
+      "createdAt": "2024-11-15T11:00:02.940Z",
+      "updatedAt": "2024-11-15T11:00:02.940Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Staked Mode? Voted? Claim OP!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility and claim your OP before November 29th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/1ac3734d-8666-417f-aa23-e52d315ad0c1"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "ksuXTzMHP6TzIuirlZQfA",
+      "type": "Entry",
+      "createdAt": "2024-11-01T12:26:33.581Z",
+      "updatedAt": "2024-11-01T12:26:33.581Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 13,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim Epoch 1 Staking Rewards Now"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility and claim your OP before November 15th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/f1de8941-e39b-4dc5-af74-4416b2a14150"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "76pCuxpidhLHPDnkbRxv3s",
+      "type": "Entry",
+      "createdAt": "2024-10-30T12:00:03.261Z",
+      "updatedAt": "2024-10-30T12:00:03.261Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "VOTING CONCLUDES TODAY"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "jDAIuaUOjuTdD4Y42V0Id",
+            "type": "Asset",
+            "createdAt": "2024-10-18T07:43:08.658Z",
+            "updatedAt": "2024-10-18T07:43:08.658Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "Notification s03"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/jDAIuaUOjuTdD4Y42V0Id/Notification_s03.png",
+                "details": {
+                  "size": 3500,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "Notification s03.png",
+                "contentType": "image/png"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Don't forget to cast your vote and influence the incentives flow in the ecosystem."
+      },
+      "link": {
+        "en-US": "https://gov.mode.network/plugins/voting/#/"
+      },
+      "category": {
+        "en-US": [
+          "VOTE"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2YGGWDCh2TWZC0Jd1dBMVE",
+      "type": "Entry",
+      "createdAt": "2024-10-28T13:00:02.164Z",
+      "updatedAt": "2024-10-28T13:00:02.164Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "JOIN EXCLUSIVE TG GROUPS"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "74UbrqYAzRwNgNLCbqdwNJ",
+            "type": "Asset",
+            "createdAt": "2024-10-25T14:54:42.710Z",
+            "updatedAt": "2024-10-25T14:54:42.710Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "Notification tg"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/74UbrqYAzRwNgNLCbqdwNJ/Notification_tg.png",
+                "details": {
+                  "size": 721,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "Notification tg.png",
+                "contentType": "image/png"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "If you’re staking MODE & BPT, you’re in! Don’t miss out on the gov chatter and more."
+      },
+      "link": {
+        "en-US": "https://guild.xyz/mode-telegram"
+      },
+      "category": {
+        "en-US": [
+          "community"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3uzHjb7eyTKLItPb9ROnor",
+      "type": "Entry",
+      "createdAt": "2024-10-26T14:00:02.455Z",
+      "updatedAt": "2024-10-26T14:00:02.455Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 12,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Remember to upgrade to keep earning OP"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "jrMNrHB6fjmTOzjNIGrOW",
+            "type": "Asset",
+            "createdAt": "2024-10-18T13:59:20.188Z",
+            "updatedAt": "2024-10-18T13:59:52.586Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 5,
+            "revision": 2
+          },
+          "fields": {
+            "title": {
+              "en-US": "Notification SV"
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/jrMNrHB6fjmTOzjNIGrOW/Notification_SV.svg",
+                "details": {
+                  "size": 13152,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "Notification SV.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "If you haven't yet, remember to upgrade your staking position and vote."
+      },
+      "link": {
+        "en-US": "https://app.mode.network/migrate"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6C8bAdpYlQ4VsOIQm0MvXY",
+      "type": "Entry",
+      "createdAt": "2024-10-25T18:00:02.349Z",
+      "updatedAt": "2024-10-25T18:00:02.349Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "VOTING HAS STARTED"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "jDAIuaUOjuTdD4Y42V0Id",
+            "type": "Asset",
+            "createdAt": "2024-10-18T07:43:08.658Z",
+            "updatedAt": "2024-10-18T07:43:08.658Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "Notification s03"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/jDAIuaUOjuTdD4Y42V0Id/Notification_s03.png",
+                "details": {
+                  "size": 3500,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "Notification s03.png",
+                "contentType": "image/png"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Use your onchain voting power to support your favorite Mode projects"
+      },
+      "link": {
+        "en-US": "https://gov.mode.network/plugins/voting/#/"
+      },
+      "category": {
+        "en-US": [
+          "VOTE"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3ssWp32G84vZXaFh8mPz6I",
+      "type": "Entry",
+      "createdAt": "2024-10-25T13:02:08.167Z",
+      "updatedAt": "2024-10-25T14:47:29.397Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 18,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before November 1, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/67e16815-b00d-4152-b04b-50a7936762bd"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3E4ipWlISQLio8m6O5WUDK",
+      "type": "Entry",
+      "createdAt": "2024-10-18T18:30:01.935Z",
+      "updatedAt": "2024-10-18T18:30:01.935Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 23,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Grab your Season 2 claim"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "1imz6W8sy49vTNpLrFGzus",
+            "type": "Asset",
+            "createdAt": "2024-10-18T14:14:24.084Z",
+            "updatedAt": "2024-10-18T14:14:24.084Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "aidrop"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/1imz6W8sy49vTNpLrFGzus/aidrop.svg",
+                "details": {
+                  "size": 26696,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "aidrop.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility, claim tokens to stake, vote, and earn!"
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/1878e884-40b3-4d87-87ca-5c16a0ce66d0"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "XQghfjRIOLOjoUdcxiXqC",
+      "type": "Entry",
+      "createdAt": "2024-10-18T14:41:26.247Z",
+      "updatedAt": "2024-10-18T14:41:26.247Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 10,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "59% APY on Governance"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "jrMNrHB6fjmTOzjNIGrOW",
+            "type": "Asset",
+            "createdAt": "2024-10-18T13:59:20.188Z",
+            "updatedAt": "2024-10-18T13:59:52.586Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 5,
+            "revision": 2
+          },
+          "fields": {
+            "title": {
+              "en-US": "Notification SV"
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/jrMNrHB6fjmTOzjNIGrOW/Notification_SV.svg",
+                "details": {
+                  "size": 13152,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "Notification SV.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Upgrade your old staking position and vote to keep earning OP with 59% APY!"
+      },
+      "link": {
+        "en-US": "https://app.mode.network/migrate"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6a1v7LhtH7kJOs1JGisCMl",
+      "type": "Entry",
+      "createdAt": "2024-10-18T14:39:35.810Z",
+      "updatedAt": "2024-10-18T14:39:35.810Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Welcome to Season 3"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "5MboLTIdZL3AsbAXYkXW3W",
+            "type": "Asset",
+            "createdAt": "2024-10-18T11:23:30.062Z",
+            "updatedAt": "2024-10-18T11:23:30.062Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "s03"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/5MboLTIdZL3AsbAXYkXW3W/s03.svg",
+                "details": {
+                  "size": 469,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "s03.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Stake & vote to earn rewards, and earn your share of $2 Million by using dapps"
+      },
+      "category": {
+        "en-US": [
+          "News"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1Gin2mnZtt0bjQnOrTt5A5",
+      "type": "Entry",
+      "createdAt": "2024-10-18T07:45:24.063Z",
+      "updatedAt": "2024-10-18T11:27:44.576Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Incoming: Season 3"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "jDAIuaUOjuTdD4Y42V0Id",
+            "type": "Asset",
+            "createdAt": "2024-10-18T07:43:08.658Z",
+            "updatedAt": "2024-10-18T07:43:08.658Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "Notification s03"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/jDAIuaUOjuTdD4Y42V0Id/Notification_s03.png",
+                "details": {
+                  "size": 3500,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "Notification s03.png",
+                "contentType": "image/png"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Season 3 kicks off this week with $2 Million incentives up for grabs."
+      },
+      "link": {
+        "en-US": "https://mode.mirror.xyz/p8IasF_R3wFhRZmmoP6bf8gHQ-ZfBK6O0pMXBQBOmOw"
+      },
+      "category": {
+        "en-US": [
+          "News"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4RdHxnMuncoNbuyel9P3xB",
+      "type": "Entry",
+      "createdAt": "2024-10-18T11:00:02.618Z",
+      "updatedAt": "2024-10-18T11:00:02.618Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 22!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before October 25, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/a90289d5-e2d9-484f-8de3-55545c979342"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4rPBj7OiIee6h6rUi49TJe",
+      "type": "Entry",
+      "createdAt": "2024-10-11T11:00:02.802Z",
+      "updatedAt": "2024-10-11T11:00:02.802Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "It's that time - claim now!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before October 18th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/401d2082-8933-4f2b-917f-8263f3d4b6f9"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7ik3gnRT6ZX1UBWeT6zp4V",
+      "type": "Entry",
+      "createdAt": "2024-10-04T11:00:02.182Z",
+      "updatedAt": "2024-10-04T11:00:02.182Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 20!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before October 11, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/ebfffbf1-50e3-4125-a537-165e3f8989e5"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "bK6NomGVre1CxdhB2srjf",
+      "type": "Entry",
+      "createdAt": "2024-09-27T11:00:02.053Z",
+      "updatedAt": "2024-09-27T11:00:02.053Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "It's that time - claim now!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before October 4th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/08831822-ae5a-487e-bdec-b3b77ee75047"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2yStHO2xRcuMD1uMcuMFoz",
+      "type": "Entry",
+      "createdAt": "2024-09-20T11:00:03.139Z",
+      "updatedAt": "2024-09-20T11:00:03.139Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Week 18 staking reward is live!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before September 27, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/c0b139ae-6cbf-4b3f-bb7d-9b6c0070532d"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2kYAoCLAyyZGhn5FdKGKAz",
+      "type": "Entry",
+      "createdAt": "2024-09-13T11:00:03.420Z",
+      "updatedAt": "2024-09-13T11:00:03.420Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 17!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before September 20, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/0f02569b-0204-4dd8-ab17-ba6653db95c4"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7SHrZkrCfJyyNUVGUtwLY",
+      "type": "Entry",
+      "createdAt": "2024-09-06T11:00:02.673Z",
+      "updatedAt": "2024-09-06T11:00:02.673Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "It's that time - claim now!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before September 13th, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/9d721e1b-12d0-43ff-8ab3-97944e00038f"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6E21ulnr0F3cStT4OECfrZ",
+      "type": "Entry",
+      "createdAt": "2024-08-30T11:00:02.769Z",
+      "updatedAt": "2024-08-30T11:00:02.769Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Week 15 staking reward is live!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before September 6, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/8a448c09-f7d4-4dc8-b19e-5f050b9976e2"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5dW0hN45I7CYDriFhoSjvu",
+      "type": "Entry",
+      "createdAt": "2024-08-23T11:00:02.078Z",
+      "updatedAt": "2024-08-23T11:00:02.078Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 14"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before August 30, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/fa22b924-2f78-48fa-abed-ac831378a226"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2wPUO7SglrIZoWfsKnO8G6",
+      "type": "Entry",
+      "createdAt": "2024-08-16T11:00:02.688Z",
+      "updatedAt": "2024-08-16T11:00:02.688Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 13!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before August 23, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/e049e2f4-6c53-48f1-83a3-3c1e030bce55"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "15bIA46zd2w3Fumk0rKFUt",
+      "type": "Entry",
+      "createdAt": "2024-08-15T15:22:15.835Z",
+      "updatedAt": "2024-08-15T15:22:15.835Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 9,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Introducing Perp Dexes Competition"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3ZJsvrvisPKT18HvYyM1TE",
+            "type": "Asset",
+            "createdAt": "2024-06-17T17:07:55.837Z",
+            "updatedAt": "2024-06-17T17:07:55.837Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "NotificationPTS"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/3ZJsvrvisPKT18HvYyM1TE/NotificationPTS.svg",
+                "details": {
+                  "size": 4522,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "NotificationPTS.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Earn your share of 5 million daily points by trading on Logx, BMX, Print3r and ModeMax dapps."
+      },
+      "category": {
+        "en-US": [
+          "Update"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7SVZiLQLIjH1jd8IxprkO",
+      "type": "Entry",
+      "createdAt": "2024-08-09T11:00:02.552Z",
+      "updatedAt": "2024-08-09T11:00:02.552Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Your weekly OP has arrived!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before August 16, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/7a0cb3b0-36b0-4d57-be99-8bf8c6d8c4ec"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2Yhhjp5oCqxNvTTF1BGZwh",
+      "type": "Entry",
+      "createdAt": "2024-08-05T21:00:02.207Z",
+      "updatedAt": "2024-08-05T21:00:02.207Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Vested MODE can be claimed"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "1u7rvAsx5TswNMiMQERAX7",
+            "type": "Asset",
+            "createdAt": "2024-08-05T17:34:32.629Z",
+            "updatedAt": "2024-08-05T17:34:32.629Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "unlock"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/1u7rvAsx5TswNMiMQERAX7/unlock.svg",
+                "details": {
+                  "size": 443,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "unlock.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "If you had MODE vesting from Season 1 and did not remove funds, you can now claim the rest of your tokens!"
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/34f9ade9-86fb-4472-9cf7-8f7330fd0e20"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6cHSc7VwQ4YpqAX2YiZT6n",
+      "type": "Entry",
+      "createdAt": "2024-08-02T11:00:02.069Z",
+      "updatedAt": "2024-08-02T11:00:02.069Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Your weekly OP has arrived"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before August 9, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/f7148000-7edd-4195-bd93-01bee7ca4dab"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "143wUt293eq6iyVs8oTIEj",
+      "type": "Entry",
+      "createdAt": "2024-08-01T16:18:14.264Z",
+      "updatedAt": "2024-08-01T16:18:14.264Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Get a 2nd chance to claim OP"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "5dpT4KcrHdcgPgHneibQaJ",
+            "type": "Asset",
+            "createdAt": "2024-08-01T16:11:58.493Z",
+            "updatedAt": "2024-08-01T16:11:58.493Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "Notification OP2"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/5dpT4KcrHdcgPgHneibQaJ/Notification_OP2.svg",
+                "details": {
+                  "size": 75030,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "Notification OP2.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Missed a claim in the past 10 weeks? We give you a second chance. Claim before August 12, 23:59 UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/f22dcdf5-8a06-45d6-b863-fa36bdc43c80"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2M7lspHu8dd3SzbQb9RWSo",
+      "type": "Entry",
+      "createdAt": "2024-07-26T11:00:02.042Z",
+      "updatedAt": "2024-07-26T11:00:02.042Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "It's that time - claim now!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before August 2nd, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/c5382e3d-4056-4bbb-91ba-7229f058ebc9"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5DhKpKUP4Z3XYZvUWigzTv",
+      "type": "Entry",
+      "createdAt": "2024-07-19T11:00:02.565Z",
+      "updatedAt": "2024-07-19T11:00:02.565Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 9 now"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before July 26, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/f8c1a7ed-e09a-4e05-aca2-da58168a12e3"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "SmyhtYi3qhaepYj5eVvMB",
+      "type": "Entry",
+      "createdAt": "2024-07-19T09:35:59.557Z",
+      "updatedAt": "2024-07-19T09:35:59.557Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 15,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Time to place your bets"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3ythDrQUewL3LAbNQZJTNT",
+            "type": "Asset",
+            "createdAt": "2024-07-19T09:29:31.574Z",
+            "updatedAt": "2024-07-19T09:29:31.574Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "betmodeSQ"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/3ythDrQUewL3LAbNQZJTNT/betmodeSQ.svg",
+                "details": {
+                  "size": 680,
+                  "image": {
+                    "width": 120,
+                    "height": 120
+                  }
+                },
+                "fileName": "betmodeSQ.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Play YOLO on BetMode to earn your share of 5 million daily activity points."
+      },
+      "link": {
+        "en-US": "https://www.betmode.io/"
+      },
+      "category": {
+        "en-US": [
+          "Update"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4647VG5NNS6BtCmLTOPeRd",
+      "type": "Entry",
+      "createdAt": "2024-07-12T11:00:02.150Z",
+      "updatedAt": "2024-07-12T11:00:02.150Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 4,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Week 8 staking reward is live!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before July 19, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/b19d4386-3f84-4769-b889-d4be8397bfd4"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6SSYqkxCTco7cqdqjBr4dT",
+      "type": "Entry",
+      "createdAt": "2024-07-05T11:00:02.718Z",
+      "updatedAt": "2024-07-05T11:00:02.718Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 7"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before July 12, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/1e4a2eda-99cc-4ca4-8896-1fe28c6c9ebc"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3QWyU9HC2plSTfQUfEmW2a",
+      "type": "Entry",
+      "createdAt": "2024-07-05T08:39:57.227Z",
+      "updatedAt": "2024-07-05T08:39:57.227Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 7,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Dashboard updates in progress"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3ZJsvrvisPKT18HvYyM1TE",
+            "type": "Asset",
+            "createdAt": "2024-06-17T17:07:55.837Z",
+            "updatedAt": "2024-06-17T17:07:55.837Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "NotificationPTS"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/3ZJsvrvisPKT18HvYyM1TE/NotificationPTS.svg",
+                "details": {
+                  "size": 4522,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "NotificationPTS.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Some numbers may be temporarily frozen. We appreciate your understanding."
+      },
+      "category": {
+        "en-US": [
+          "Update"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "QyNbNQ8SCVR5VbEAhPaYU",
+      "type": "Entry",
+      "createdAt": "2024-06-28T11:00:02.736Z",
+      "updatedAt": "2024-06-28T11:00:02.736Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 5,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 6 now"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before July 5, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/0b99e43b-a93f-4b76-a0ff-8f69f4c4015f"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "Jz15eDcm3HfmRgcA5zTkd",
+      "type": "Entry",
+      "createdAt": "2024-06-21T11:00:02.685Z",
+      "updatedAt": "2024-06-21T11:00:02.685Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 6,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Week 5 staking reward is live!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before June 28, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/50cc10d7-ce40-4795-b077-a2409a8af19c"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "l9oSTIs60SGaLe1GqW5BB",
+      "type": "Entry",
+      "createdAt": "2024-06-17T17:08:22.434Z",
+      "updatedAt": "2024-06-17T17:08:22.434Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Introducing Activity Points"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3ZJsvrvisPKT18HvYyM1TE",
+            "type": "Asset",
+            "createdAt": "2024-06-17T17:07:55.837Z",
+            "updatedAt": "2024-06-17T17:07:55.837Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "NotificationPTS"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/3ZJsvrvisPKT18HvYyM1TE/NotificationPTS.svg",
+                "details": {
+                  "size": 4522,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "NotificationPTS.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Earn your share of 5 million daily points by trading on dapps."
+      },
+      "link": {
+        "en-US": "https://mode.mirror.xyz/gkjxhhlAA3QGygIpxDqfuoqCLFUrccWXYBKUQfjnUhY"
+      },
+      "category": {
+        "en-US": [
+          "Update"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4gkcbcn0tikSQemKlmNK0O",
+      "type": "Entry",
+      "createdAt": "2024-06-14T11:00:02.209Z",
+      "updatedAt": "2024-06-14T11:00:02.209Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 8,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Claim your OP for week 4 now"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before June 21, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/3a4e246d-002b-454f-a18a-281e9775d2a9"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2SuKsGzweTktBQWqvlPrNL",
+      "type": "Entry",
+      "createdAt": "2024-06-07T12:38:36.807Z",
+      "updatedAt": "2024-06-07T12:38:36.807Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 3,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Week 3 staking reward is live!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before June 14, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/bdc27b5b-27e8-4be8-b848-fbdb44971c61"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4vnE6MsWluEerqA8SwGtCp",
+      "type": "Entry",
+      "createdAt": "2024-06-06T11:32:12.615Z",
+      "updatedAt": "2024-06-06T11:32:12.615Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 16,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "id": {
+        "en-US": 2
+      },
+      "title": {
+        "en-US": "Claim your Rewards from DevDrop1 Starting Today"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3H2x8dUuZs90ukKn97YefM",
+            "type": "Asset",
+            "createdAt": "2024-05-29T16:18:40.455Z",
+            "updatedAt": "2024-05-29T16:18:40.455Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 5,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "DevDrop s"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/3H2x8dUuZs90ukKn97YefM/IMG_1.png",
+                "details": {
+                  "size": 11161,
+                  "image": {
+                    "width": 81,
+                    "height": 81
+                  }
+                },
+                "fileName": "IMG 1.png",
+                "contentType": "image/png"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Rewards will be distributed on a daily vested schedule for 100 days. Claim Period Ends by September 27th. Remember to come back and claim your full rewards!"
+      },
+      "link": {
+        "en-US": "https://app.mode.network/devdrop_claim/"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "4foW0Pbxy78RY5EKY9xtFE",
+      "type": "Entry",
+      "createdAt": "2024-05-31T11:37:46.961Z",
+      "updatedAt": "2024-05-31T11:37:46.961Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 20,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "title": {
+        "en-US": "Week 2 staking reward is live!"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "Check your eligibility now and claim your tokens before June 7, 11am UTC."
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/0d98fe01-1589-4281-903b-ecf4f7341c5c"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "7pbYuLiB13S5uFHJ2FKKTp",
+      "type": "Entry",
+      "createdAt": "2024-05-30T11:19:31.848Z",
+      "updatedAt": "2024-05-30T11:19:31.848Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 18,
+      "revision": 1,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "id": {
+        "en-US": 11
+      },
+      "title": {
+        "en-US": "Week 1 OP claim ending soon"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "42ZnicGlG6IsiILb9JHIoI",
+            "type": "Asset",
+            "createdAt": "2024-05-29T14:48:49.692Z",
+            "updatedAt": "2024-05-29T14:48:49.692Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "OPclaim"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/42ZnicGlG6IsiILb9JHIoI/OPclaim.svg",
+                "details": {
+                  "size": 2622,
+                  "image": {
+                    "width": 56,
+                    "height": 56
+                  }
+                },
+                "fileName": "OPclaim.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "The OP claim for staking week 1 ends on May 30th, 11am UTC. Don't forget to claim!"
+      },
+      "link": {
+        "en-US": "https://app.hedgey.finance/claim/49d79d98-8eae-4102-bfcd-1a0a7e924502"
+      },
+      "category": {
+        "en-US": [
+          "Earn"
+        ]
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "9jvMLHuH1NEhngxzImP0X",
+      "type": "Entry",
+      "createdAt": "2024-05-29T12:02:06.062Z",
+      "updatedAt": "2024-05-29T16:19:02.013Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 42,
+      "revision": 4,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "news"
+        }
+      }
+    },
+    "fields": {
+      "id": {
+        "en-US": 3
+      },
+      "title": {
+        "en-US": "DevDrop 1 Conclude on May 30th UTC 00:00, Rewards can be claimed in a Week"
+      },
+      "image": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "3H2x8dUuZs90ukKn97YefM",
+            "type": "Asset",
+            "createdAt": "2024-05-29T16:18:40.455Z",
+            "updatedAt": "2024-05-29T16:18:40.455Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 5,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "DevDrop s"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/3H2x8dUuZs90ukKn97YefM/IMG_1.png",
+                "details": {
+                  "size": 11161,
+                  "image": {
+                    "width": 81,
+                    "height": 81
+                  }
+                },
+                "fileName": "IMG 1.png",
+                "contentType": "image/png"
+              }
+            }
+          }
+        }
+      },
+      "previewText": {
+        "en-US": "A snapshot of the number of photons and orbs you own will be taken and the rewards in $Mode will be calculated and made available to claim in 1 week"
+      }
+    }
+  }
+]

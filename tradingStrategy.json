@@ -1,0 +1,657 @@
+[
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1Mz8VswboPoOe4wPOTxAlu",
+      "type": "Entry",
+      "createdAt": "2025-10-01T17:40:41.371Z",
+      "updatedAt": "2025-10-08T12:03:38.248Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 20,
+      "revision": 5,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "tradingStrategy"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "id": "97cb6bab-6bac-4c6e-a822-ca3d6b74790f",
+      "title": "Trend Agent",
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "Cc29L04q5DnHztyu6uxLI",
+          "type": "Asset",
+          "createdAt": "2025-09-15T20:10:20.845Z",
+          "updatedAt": "2025-10-07T16:02:39.131Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 8,
+          "revision": 2,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Bollinger Band",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/Cc29L04q5DnHztyu6uxLI/image_605.png",
+            "details": {
+              "size": 9652565,
+              "image": {
+                "width": 3873,
+                "height": 2171
+              }
+            },
+            "fileName": "image 605.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "logo": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "2IPuBh0rWWOqBDKq99KqQX",
+          "type": "Asset",
+          "createdAt": "2024-11-06T10:26:39.330Z",
+          "updatedAt": "2025-10-07T16:03:20.412Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 19,
+          "revision": 5,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "trend icon",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/2IPuBh0rWWOqBDKq99KqQX/Screenshot_2025-10-07_at_17.00.34.png",
+            "details": {
+              "size": 116982,
+              "image": {
+                "width": 574,
+                "height": 512
+              }
+            },
+            "fileName": "Screenshot 2025-10-07 at 17.00.34.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "description": "The Trend Agent uses AI to detect strong trends and rides them as long as the trend persists. It's best suited for slow, stable trends. You decide the pair, it manages the trade from entry to exit."
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5fhEyMIrTgW3xrq7gGiXWj",
+      "type": "Entry",
+      "createdAt": "2025-10-01T17:35:19.978Z",
+      "updatedAt": "2025-10-08T12:03:30.634Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 18,
+      "revision": 5,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "tradingStrategy"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "id": "e79becf7-c4d5-4e99-a82d-b73ace3d7c24",
+      "title": "Breakout Agent",
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "5ypsp9ODr7bHsK6AFTelCb",
+          "type": "Asset",
+          "createdAt": "2025-09-10T18:47:54.696Z",
+          "updatedAt": "2025-10-07T16:10:11.596Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 16,
+          "revision": 4,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Breakout agent",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/5ypsp9ODr7bHsK6AFTelCb/image_606.png",
+            "details": {
+              "size": 2054789,
+              "image": {
+                "width": 2579,
+                "height": 1451
+              }
+            },
+            "fileName": "image_606.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "logo": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "4WFhcXyoV0AahGfEc1Fwo",
+          "type": "Asset",
+          "createdAt": "2024-11-27T15:40:30.792Z",
+          "updatedAt": "2025-10-07T16:01:15.351Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 8,
+          "revision": 2,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "breakout agent icon",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/4WFhcXyoV0AahGfEc1Fwo/Screenshot_2025-10-07_at_17.00.18.png",
+            "details": {
+              "size": 223964,
+              "image": {
+                "width": 602,
+                "height": 562
+              }
+            },
+            "fileName": "Screenshot 2025-10-07 at 17.00.18.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "description": "The Breakout Agent waits for price to burst out of its range, then strikes fast to capture the early move. It uses AI to detect catalysts, volume surges, and sudden momentum shifts. You choose the pair, it executes, and closes once momentum drops."
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "3zjcvKN6A6c8kkuMISAmjm",
+      "type": "Entry",
+      "createdAt": "2025-09-23T20:41:53.422Z",
+      "updatedAt": "2025-10-01T17:39:55.845Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 27,
+      "revision": 7,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "tradingStrategy"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "id": "8144c6a9-7439-4a04-a417-0f9c177db5bd",
+      "title": "Breakout Agent",
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "5ypsp9ODr7bHsK6AFTelCb",
+          "type": "Asset",
+          "createdAt": "2025-09-10T18:47:54.696Z",
+          "updatedAt": "2025-10-07T16:10:11.596Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 16,
+          "revision": 4,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Breakout agent",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/5ypsp9ODr7bHsK6AFTelCb/image_606.png",
+            "details": {
+              "size": 2054789,
+              "image": {
+                "width": 2579,
+                "height": 1451
+              }
+            },
+            "fileName": "image_606.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "logo": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "4WFhcXyoV0AahGfEc1Fwo",
+          "type": "Asset",
+          "createdAt": "2024-11-27T15:40:30.792Z",
+          "updatedAt": "2025-10-07T16:01:15.351Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 8,
+          "revision": 2,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "breakout agent icon",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/4WFhcXyoV0AahGfEc1Fwo/Screenshot_2025-10-07_at_17.00.18.png",
+            "details": {
+              "size": 223964,
+              "image": {
+                "width": 602,
+                "height": 562
+              }
+            },
+            "fileName": "Screenshot 2025-10-07 at 17.00.18.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "description": " Let the Breakout Agent catch big moves. It waits for price to break out of its recent range with momentum, then enters and rides the move until it fades. Bring your conviction in which asset will run, the agent handles the timing."
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "5a8RASzMiGMSr5KZcRa3ZL",
+      "type": "Entry",
+      "createdAt": "2025-09-10T18:44:34.329Z",
+      "updatedAt": "2025-10-01T17:39:37.756Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 44,
+      "revision": 12,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "tradingStrategy"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "id": "a74ed7c9-85da-438f-a6d7-626c00f24b36",
+      "title": "Trend Agent",
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "Cc29L04q5DnHztyu6uxLI",
+          "type": "Asset",
+          "createdAt": "2025-09-15T20:10:20.845Z",
+          "updatedAt": "2025-10-07T16:02:39.131Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 8,
+          "revision": 2,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Bollinger Band",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/Cc29L04q5DnHztyu6uxLI/image_605.png",
+            "details": {
+              "size": 9652565,
+              "image": {
+                "width": 3873,
+                "height": 2171
+              }
+            },
+            "fileName": "image 605.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "logo": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "2IPuBh0rWWOqBDKq99KqQX",
+          "type": "Asset",
+          "createdAt": "2024-11-06T10:26:39.330Z",
+          "updatedAt": "2025-10-07T16:03:20.412Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 19,
+          "revision": 5,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "trend icon",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/2IPuBh0rWWOqBDKq99KqQX/Screenshot_2025-10-07_at_17.00.34.png",
+            "details": {
+              "size": 116982,
+              "image": {
+                "width": 574,
+                "height": 512
+              }
+            },
+            "fileName": "Screenshot 2025-10-07 at 17.00.34.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "description": "Pick the coin you believe in and let the Trend Agent ride the momentum. You bring the edge in asset selection, it handles timing, entries, and exits."
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "6qtXx5C6LWBeAYt3tJqPwy",
+      "type": "Entry",
+      "createdAt": "2025-09-25T19:04:41.775Z",
+      "updatedAt": "2025-09-26T18:04:03.245Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 9,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "tradingStrategy"
+        }
+      },
+      "locale": "en-US"
+    },
+    "fields": {
+      "id": "427e494f-9932-4289-974f-5097e9ca9689",
+      "title": "Index Agent",
+      "image": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "2yCuiz4KKNpaKx5uMTDOXO",
+          "type": "Asset",
+          "createdAt": "2025-09-10T18:44:29.003Z",
+          "updatedAt": "2025-09-10T18:44:29.003Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 7,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Trend following trading strategy",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/2yCuiz4KKNpaKx5uMTDOXO/trend-following-trading-strategy.png",
+            "details": {
+              "size": 1068653,
+              "image": {
+                "width": 1024,
+                "height": 1024
+              }
+            },
+            "fileName": "trend-following-trading-strategy.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      "logo": {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "sgg539jn1u5u"
+            }
+          },
+          "id": "20QMrIg1EuRW1jxMjHPl0L",
+          "type": "Asset",
+          "createdAt": "2024-11-27T15:38:53.727Z",
+          "updatedAt": "2024-11-27T15:38:53.727Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 3,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "dapp logo mag",
+          "description": "",
+          "file": {
+            "url": "//mode-contentful.vercel.app/assets/20QMrIg1EuRW1jxMjHPl0L/dapp_logo_mag.svg",
+            "details": {
+              "size": 2699,
+              "image": {
+                "width": 256,
+                "height": 256
+              }
+            },
+            "fileName": "dapp_logo_mag.svg",
+            "contentType": "image/svg+xml"
+          }
+        }
+      },
+      "description": "Choose a basket of tokens and set each one long or short. The agent spreads your capital equally across the basket and rebalances as they drift."
+    }
+  }
+]

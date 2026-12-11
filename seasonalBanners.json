@@ -1,0 +1,326 @@
+[
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "2eeEc2u8hE0Ne1hOTSx0XY",
+      "type": "Entry",
+      "createdAt": "2025-04-10T11:53:57.609Z",
+      "updatedAt": "2025-04-10T13:19:55.861Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 23,
+      "revision": 3,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "seasonalBanners"
+        }
+      }
+    },
+    "fields": {
+      "id": {
+        "en-US": 5
+      },
+      "title": {
+        "en-US": "MODE TRADE"
+      },
+      "text": {
+        "en-US": "Trade perps natively on Mode with low fees, deep liquidity and fast execution. Deposit USDC to get started."
+      },
+      "icon": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "6p4sz7fcKSMlJfY4LrWpwo",
+            "type": "Asset",
+            "createdAt": "2024-08-05T16:46:43.480Z",
+            "updatedAt": "2024-08-05T16:46:43.480Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "ICO-mode"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/6p4sz7fcKSMlJfY4LrWpwo/ICO-mode.svg",
+                "details": {
+                  "size": 538,
+                  "image": {
+                    "width": 25,
+                    "height": 24
+                  }
+                },
+                "fileName": "ICO-mode.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "buttonText": {
+        "en-US": "Start Trading"
+      },
+      "buttonLink": {
+        "en-US": "https://trade.mode.network/perp/PERP_ETH_USDC"
+      },
+      "backgroundImage": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "5KmuOnEHqvk4hgeBcbmYOZ",
+            "type": "Asset",
+            "createdAt": "2024-10-18T10:10:35.680Z",
+            "updatedAt": "2024-10-18T10:10:35.680Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "image 554 2"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/5KmuOnEHqvk4hgeBcbmYOZ/image_554_2.png",
+                "details": {
+                  "size": 37575,
+                  "image": {
+                    "width": 390,
+                    "height": 152
+                  }
+                },
+                "fileName": "image 554_2.png",
+                "contentType": "image/png"
+              }
+            }
+          }
+        }
+      },
+      "isLink": {
+        "en-US": false
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  },
+  {
+    "metadata": {
+      "tags": [],
+      "concepts": []
+    },
+    "sys": {
+      "space": {
+        "sys": {
+          "type": "Link",
+          "linkType": "Space",
+          "id": "sgg539jn1u5u"
+        }
+      },
+      "id": "1TbXuimB0oeIjjB8TIlxK4",
+      "type": "Entry",
+      "createdAt": "2025-04-10T13:02:36.612Z",
+      "updatedAt": "2025-04-10T13:19:49.460Z",
+      "environment": {
+        "sys": {
+          "id": "master",
+          "type": "Link",
+          "linkType": "Environment"
+        }
+      },
+      "publishedVersion": 14,
+      "revision": 2,
+      "contentType": {
+        "sys": {
+          "type": "Link",
+          "linkType": "ContentType",
+          "id": "seasonalBanners"
+        }
+      }
+    },
+    "fields": {
+      "id": {
+        "en-US": 7
+      },
+      "title": {
+        "en-US": "OP INCENTIVES"
+      },
+      "text": {
+        "en-US": "Stake and vote to earn staking rewards, and earn your share of OP incentives by using dapps! More rewards unlock after each voting epoch."
+      },
+      "icon": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "XmCinyesIzgl0FQnWKjoD",
+            "type": "Asset",
+            "createdAt": "2024-08-05T10:32:31.994Z",
+            "updatedAt": "2024-08-05T10:32:31.994Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 7,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "op-round"
+            },
+            "description": {
+              "en-US": "op-round"
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/XmCinyesIzgl0FQnWKjoD/optimism.svg",
+                "details": {
+                  "size": 1607,
+                  "image": {
+                    "width": 500,
+                    "height": 500
+                  }
+                },
+                "fileName": "optimism.svg",
+                "contentType": "image/svg+xml"
+              }
+            }
+          }
+        }
+      },
+      "buttonText": {
+        "en-US": "Stake Mode"
+      },
+      "buttonLink": {
+        "en-US": "https://gov.mode.network/"
+      },
+      "backgroundImage": {
+        "en-US": {
+          "metadata": {
+            "tags": [],
+            "concepts": []
+          },
+          "sys": {
+            "space": {
+              "sys": {
+                "type": "Link",
+                "linkType": "Space",
+                "id": "sgg539jn1u5u"
+              }
+            },
+            "id": "4MsaKOCepXqmtIExTHwZgr",
+            "type": "Asset",
+            "createdAt": "2024-10-18T10:15:55.010Z",
+            "updatedAt": "2024-10-18T10:15:55.010Z",
+            "environment": {
+              "sys": {
+                "id": "master",
+                "type": "Link",
+                "linkType": "Environment"
+              }
+            },
+            "publishedVersion": 3,
+            "revision": 1
+          },
+          "fields": {
+            "title": {
+              "en-US": "image 554 3"
+            },
+            "description": {
+              "en-US": ""
+            },
+            "file": {
+              "en-US": {
+                "url": "//mode-contentful.vercel.app/assets/4MsaKOCepXqmtIExTHwZgr/image_554_3.png",
+                "details": {
+                  "size": 28647,
+                  "image": {
+                    "width": 390,
+                    "height": 152
+                  }
+                },
+                "fileName": "image 554_3.png",
+                "contentType": "image/png"
+              }
+            }
+          }
+        }
+      },
+      "isLink": {
+        "en-US": false
+      },
+      "isSelectedUsersGroup": {
+        "en-US": false
+      }
+    }
+  }
+]
